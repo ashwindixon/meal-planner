@@ -1,6 +1,8 @@
 store,item,package_qty,unit,price,updated,source_url
-H-E-B,avocado,170,g,1.78,2026-11-30,https://www.heb.com/heb/product-detail/fresh-large-hass-avocados/318627
-Target,avocado,170,g,1.19,2026-11-30,https://www.target.com/p/greenskin-avocado-each/-/A-47095643
+Costco,avocado,6,count,3.99,2026-11-30,https://app.warehouserunner.com/costco/647465-avocados-hass-variety-6-count
+H-E-B,avocado,1,count,1.78,2026-11-30,https://www.heb.com/product-detail/fresh-large-hass-avocado/318627
+Target,avocado,4,count,2.99,2026-11-30,https://www.target.com/p/hass-avocados-4ct-good-38-gather-8482/-/A-81957708
+Walmart,avocado,1,count,0.60,2026-11-30,https://www.walmart.com/ip/Fresh-Hass-Avocados-Each/44390949
 Costco,beef sirloin,453.592,g,8.99,2026-11-30,https://sameday.costco.com/store/costco/products/16916645-kirkland-signature-usda-choice-beef-loin-top-sirloin-steak-boneless-cap-off-per-lb-caplets-lb-caps
 H-E-B,beef sirloin,453.592,g,10.49,2026-11-30,https://www.heb.com/product-detail/h-e-b-beef-top-sirloin-steak-usda-select/371824
 Target,beef sirloin,453.592,g,14.99,2026-11-30,https://www.target.com/p/angus-beef-petite-sirloin-steak-price-per-lb-good-38-gather-8482/-/A-91109758
@@ -50,10 +52,18 @@ H-E-B,chicken thighs,1288.2,g,11.90,2026-11-30,https://www.heb.com/product-detai
 Target,chicken thighs,861.826,g,9.48,2026-11-30,https://www.target.com/p/no-antibiotics-ever-air-chilled-boneless-skinless-chicken-thighs-0-75-1-90lbs-price-per-lb-good-38-gather-8482/-/A-95227734
 Walmart,chicken thighs,907.185,g,2.58,2026-11-30,https://www.walmart.com/c/best-sellers/chicken-thighs-bone-in-skin-on
 Walmart,chicken thighs,1814.37,g,7.96,2026-11-30,https://www.walmart.com/c/kp/chicken-thighs-bone-in
+Costco,chickpeas,3515,g,7.99,2026-11-30,https://app.warehouserunner.com/costco/1011378-goya-chick-peas-8-15-5-oz-7-75-lbs
+H-E-B,chickpeas,425.2,g,0.92,2026-11-30,https://www.heb.com/product-detail/h-e-b-garbanzo-beans/921750
+Target,chickpeas,439,g,1.19,2026-11-30,https://www.target.com/p/organic-low-sodium-chickpeas-garbanzo-beans-15oz-good-38-gather-8482/-/A-78654074
+Walmart,chickpeas,439,g,0.92,2026-11-30,https://www.instacart.com/products/20633886?retailerSlug=walmart
 Costco,cilantro,453.592,g,2.99,2026-11-30,https://app.warehouserunner.com/costco/652396-cello-cilantro-1-lb
 H-E-B,cilantro,56.699,g,0.57,2026-11-30,https://www.heb.com/product-detail/fresh-cilantro/325175
 Target,cilantro,28.35,g,1.79,2026-11-30,https://www.target.com/p/organic-fresh-cilantro-1ct/-/A-95161820
 Walmart,cilantro,70.874,g,0.93,2026-11-30,https://www.walmart.com/ip/Fresh-Whole-Green-Cilantro-Bunch-1-Bunch-Fresh-Produce/160597260
+Costco,coconut milk,2424,ml,8.99,2026-11-30,https://app.warehouserunner.com/costco/9440-thai-kitchen-organic-coconut-milk-6-13-66-oz
+H-E-B,coconut milk,399,ml,2.98,2026-11-30,https://www.heb.com/product-detail/kin-dee-organic-unsweetened-coconut-milk/6669501
+Target,coconut milk,399,ml,2.29,2026-11-30,https://www.target.com/p/organic-coconut-milk-13-5oz-good-38-gather-8482/-/A-54600365
+Walmart,coconut milk,400,ml,2.25,2026-11-30,https://www.walmart.com/ip/Great-Value-Coconut-Milk-13-5-fl-oz-Can/1522874513
 Costco,corn,2267.96,g,8.99,2026-11-30,https://app.warehouserunner.com/costco/1215095
 H-E-B,corn,432.33,g,0.88,2026-11-30,https://www.heb.com/product-detail/h-e-b-whole-kernel-corn/126228
 Target,corn,432.33,g,0.89,2026-11-30,https://www.target.com/p/golden-sweet-whole-kernel-corn-15-25oz-good-38-gather-8482/-/A-79466788
@@ -71,6 +81,15 @@ Costco,cucumber,680.389,g,7.49,2026-11-30,https://app.warehouserunner.com/costco
 H-E-B,cucumber,453.592,g,0.98,2026-11-30,https://www.heb.com/product-detail/fresh-cucumber/319432
 Target,cucumber,300,g,0.89,2026-11-30,https://www.target.com/p/cucumber-each/-/A-13728423
 Walmart,cucumber,28.35,g,0.66,2026-11-30,https://www.walmart.com/ip/Cucumber-1-Each/44390954
+H-E-B,curry leaves,42.5,g,1.98,2026-11-30,https://www.heb.com/product-detail/fresh-curry-leaves/16019082
+Costco,edamame,2722,g,13.29,2026-11-30,https://app.warehouserunner.com/costco/1062201-organic-imperial-grdn-edamame-steam-bags-12-8-oz-6-lbs
+H-E-B,edamame,453.6,g,2.56,2026-11-30,https://www.heb.com/product-detail/h-e-b-frozen-steamable-in-shell-edamame-soybean/647012
+Target,edamame,340,g,1.99,2026-11-30,https://www.target.com/p/frozen-steam-in-bag-edamame-12oz-good-38-gather-8482/-/A-82096166
+Walmart,edamame,340,g,1.92,2026-11-30,https://www.walmart.com/ip/Great-Value-Frozen-Edamame-12-oz/328567678
+Costco,eggs,24,count,6.77,2026-11-30,https://www.weeklyadlist.com/costco-24-eggs-price/
+H-E-B,eggs,12,count,2.86,2026-11-30,https://www.heb.com/product-detail/h-e-b-grade-aa-cage-free-large-white-eggs/325137
+Target,eggs,12,count,1.49,2026-11-30,https://www.target.com/p/grade-a-large-eggs-12ct-good-38-gather-8482-packaging-may-vary/-/A-14713534
+Walmart,eggs,12,count,1.67,2026-11-30,https://www.walmart.com/ip/Great-Value-Large-White-Eggs-12-Count/145051970
 Costco,feta cheese,799.457,g,15.79,2026-11-30,https://app.warehouserunner.com/costco/7186561-kirkland-signature-organic-greek-feta-28-2-ounce-package
 H-E-B,feta cheese,227,g,4.48,2026-11-30,https://www.heb.com/product-detail/h-e-b-traditional-block-feta-cheese/948054
 Target,feta cheese,227,g,4.89,2026-11-30,https://www.target.com/p/feta-cheese-chunk-8oz-good-38-gather-8482/-/A-88076221
@@ -112,14 +131,23 @@ Costco,heavy cream,946.353,ml,4.49,2026-11-30,https://app.warehouserunner.com/co
 H-E-B,heavy cream,473,ml,3.39,2026-11-30,https://www.heb.com/product-detail/h-e-b-heavy-whipping-cream/676456
 Target,heavy cream,473,ml,2.99,2026-11-30,https://www.target.com/p/heavy-whipping-cream-16-fl-oz-1pt-good-38-gather-8482/-/A-54550905
 Walmart,heavy cream,473.176,ml,2.96,2026-11-30,https://www.walmart.com/ip/Land-O-Lakes-Heavy-Whipping-Cream-16-fl-oz/15556068
-Costco,honey,2129.29,ml,19.59,2026-11-30,https://app.warehouserunner.com/costco/1032932-kirkland-signature-org-raw-honey-bears-3-24-ounce-bottles
-H-E-B,honey,354.882,ml,4.88,2026-11-30,https://www.heb.com/product-detail/h-e-b-texas-wildflower-honey/1626659
-Walmart,honey,354.882,ml,3.36,2026-11-30,https://www.walmart.com/ip/Great-Value-Honey-12-oz/20647992
-Walmart,honey,473.176,ml,5.97,2026-11-30,https://www.walmart.com/ip/Great-Value-Raw-Honey-16-oz-Inverted-Plastic-Bottle-No-Allergens/433628197
-Costco,lime,1360.78,g,7.45,2026-11-30,https://app.warehouserunner.com/costco/335683-limes-full-case
-H-E-B,lime,453.592,g,2.98,2026-11-30,https://www.heb.com/product-detail/h-e-b-fresh-limes/5695009
+Costco,honey,2268,g,13.99,2026-11-30,https://www.costco.com/p/-/kirkland-signature-wild-flower-honey-5-lbs/100516925
+H-E-B,honey,453.6,g,11.46,2026-11-30,https://www.heb.com/product-detail/nate-s-honey-100-pure-organic-raw-unfiltered-honey/2017576
+Target,honey,340,g,6.99,2026-11-30,https://www.target.com/p/organic-wildflower-pure-honey-12oz-good-38-gather-8482/-/A-54436262
+Walmart,honey,907,g,10.97,2026-11-30,https://www.walmart.com/ip/Great-Value-Clover-Honey-32-oz/19856937
+Costco,hummus,964,g,5.89,2026-11-30,https://app.warehouserunner.com/costco/2251987-kirkland-signature-organic-hummus-34-oz-2-12-lb
+H-E-B,hummus,226.8,g,3.62,2026-11-30,https://www.heb.com/heb/product-detail/h-e-b-organics-traditional-hummus/1948311
+Target,hummus,283,g,2.99,2026-11-30,https://www.target.com/p/classic-hummus-10oz-good-gather-8482/-/A-54531895
+Walmart,hummus,283,g,2.87,2026-11-30,https://www.walmart.com/ip/Marketside-Gluten-Free-Classic-Hummus-10-oz-Ready-to-Eat-Resealable-Cup-2-Tbsp-28g-Servings/128642379
+Walmart,hummus,283,g,3.97,2026-11-30,https://www.walmart.com/ip/Sabra-Classic-Hummus-10-oz/10850129
+Costco,lentils,4536,g,12.89,2026-11-30,https://app.warehouserunner.com/costco/1098854-goya-dry-lentil-beans-10-lbs
+H-E-B,lentils,453.6,g,1.92,2026-11-30,https://www.heb.com/product-detail/h-e-b-lentils/123894
+Target,lentils,454,g,2.39,2026-11-30,https://www.target.com/p/red-lentils-16oz-good-38-gather-8482/-/A-90253094
+Walmart,lentils,454,g,1.92,2026-11-30,https://www.instacart.com/products/26157708?retailerSlug=walmart&from_gpp=true
+Costco,lime,22,count,6.99,2026-11-30,https://app.warehouserunner.com/costco/8409-limes-3-lbs-grown-in-hawaii
+H-E-B,lime,4,count,2.98,2026-11-30,https://www.heb.com/product-detail/h-e-b-fresh-extra-large-seedless-limes/5695013
 Target,lime,56.699,g,0.49,2026-11-30,https://www.instacart.com/store/target/products/2677342-limes-each
-Walmart,lime,907.185,g,4.98,2026-11-30,https://business.walmart.com/ip/Limes-2-lb-Bag/44391064
+Walmart,lime,1,count,0.62,2026-11-30,https://business.walmart.com/ip/Limes-2-lb-Bag/44391064
 Costco,milk,7570.82,ml,7.98,2026-11-30,https://app.warehouserunner.com/costco/2-kirkland-signature-whole-milk-2-1-gallon
 H-E-B,milk,3785.41,ml,4.18,2026-11-30,https://www.heb.com/product-detail/h-e-b-whole-milk/314130
 Target,milk,3785.41,ml,2.99,2026-11-30,https://www.target.com/p/vitamin-d-whole-milk-1gal-good-38-gather-8482/-/A-13276134
@@ -137,6 +165,11 @@ Costco,red onion,2267.96,g,4.99,2026-11-30,https://app.warehouserunner.com/costc
 H-E-B,red onion,453.592,g,1.18,2026-11-30,https://www.heb.com/product-detail/fresh-red-onion/325170
 Target,red onion,204.117,g,1.49,2026-11-30,https://www.target.com/p/red-onion-each/-/A-14917313
 Walmart,red onion,1360.78,g,3.74,2026-11-30,https://business.walmart.com/ip/Fresh-Whole-Red-Onion-Each/51259215
+Costco,rice,11340,g,20.99,2026-11-30,https://app.warehouserunner.com/costco/841930-kirkland-signature-thai-jasmine-rice-25-pound-bag
+H-E-B,rice,907.2,g,3.38,2026-11-30,https://www.heb.com/product-detail/mahatma-jasmine-long-grain-white-rice/7112001
+Target,rice,907,g,3.79,2026-11-30,https://www.target.com/p/jasmine-rice-2lb-good-38-gather-8482/-/A-54604313
+Walmart,rice,2268,g,3.37,2026-11-30,https://www.walmart.com/ip/Great-Value-Medium-Grain-Enriched-Calrose-Rice-5-lb/46535212
+Walmart,rice,9072,g,11.57,2026-11-30,https://www.walmart.com/ip/Great-Value-Long-Grain-Enriched-Rice-20-lb/10315883
 Costco,rolled oats,4535.92,g,7.89,2026-11-30,https://app.warehouserunner.com/costco/1736339-kirkland-signature-rolled-oats-10-lbs-160-oz
 H-E-B,rolled oats,1190.68,g,4.18,2026-11-30,https://www.heb.com/category/shop/oatmeal-hot-cereal/490116/490561
 Target,rolled oats,1190.68,g,4.39,2026-11-30,https://www.target.com/p/old-fashioned-oats-42oz-good-38-gather-8482/-/A-79364999
@@ -171,6 +204,10 @@ Costco,tomato puree,3005.05,g,5.49,2026-11-30,https://app.warehouserunner.com/co
 H-E-B,tomato puree,794,g,2.97,2026-11-30,https://www.heb.com/product-detail/cento-tomato-puree/160803
 Target,tomato puree,794,g,5.29,2026-11-30,https://www.target.com/p/muir-glen-organic-gluten-free-tomato-puree-28oz/-/A-79586105
 Walmart,tomato puree,822.136,g,1.88,2026-11-30,https://www.walmart.com/ip/Great-Value-Tomato-Puree-29-oz/10415512
+Costco,tortilla wrap,40,count,8.99,2026-11-30,https://www.costco.com/p/-/mission-10-flour-tortillas-40-count/100613364
+H-E-B,tortilla wrap,10,count,2.48,2026-11-30,https://www.heb.com/product-detail/h-e-b-burrito-grande-flour-tortillas/324976
+Target,tortilla wrap,10,count,2.99,2026-11-30,https://www.target.com/p/mission-taco-size-super-soft-flour-tortillas-10-ct/-/A-13101053
+Walmart,tortilla wrap,8,count,2.12,2026-11-30,https://www.walmart.com/ip/Great-Value-Burrito-Flour-Tortillas-20-oz-8-Count/339860540
 Costco,vegetable broth,5678.12,ml,15.99,2026-11-30,https://app.warehouserunner.com/costco/1958562-kettle-and-fire-organic-veg-broth-6-32-ounce-cartons
 H-E-B,vegetable broth,946,ml,1.98,2026-11-30,https://www.heb.com/product-detail/h-e-b-vegetable-broth/2229651
 Target,vegetable broth,946,ml,1.69,2026-11-30,https://www.target.com/p/vegetable-broth-32oz-good-38-gather-8482/-/A-54581350
