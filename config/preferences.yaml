@@ -6,7 +6,7 @@ zip: "78641"                 # used for price lookups
 stores: [Walmart, H-E-B, Costco, Target]
 monthly_budget: 500          # USD; weekly target = monthly * 12 / 52
 
-meal_slots: [breakfast, lunch, dinner]
+meal_slots: [breakfast, pre-lunch snack, lunch, pre-dinner snack, dinner]
 
 # Free text per day: who is home, busy evenings, eating out, etc.
 schedule:
