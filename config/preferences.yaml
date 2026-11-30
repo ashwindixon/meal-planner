@@ -10,9 +10,9 @@ meal_slots: [breakfast, pre-lunch snack, lunch, pre-dinner snack, dinner]
 
 # Free text per day: who is home, busy evenings, eating out, etc.
 schedule:
-  monday: "Both at home (Ashwin works from home). All meals together."
+  monday: "Both at home (Ashwin works from home). Want an early night because kelda has school next day. All meals together."
   tuesday: "Kelda is at school and takes a lunch box (food that doesn't need reheating; her pre-lunch snack should be packable too). Ashwin works from home. Separate lunches: one for Kelda, a different one for Ashwin. Dinner together."
-  wednesday: "Both at home (Ashwin works from home). Late meeting, want a quick dinner. Lunch together."
+  wednesday: "Both at home (Ashwin works from home). Want an early night because kelda has school next day. Lunch together."
   thursday: "Kelda is at school and takes a lunch box (food that doesn't need reheating; her pre-lunch snack should be packable too). Ashwin works from home. Separate lunches: one for Kelda, a different one for Ashwin. Dinner together."
   friday: "Kelda is at school and takes a lunch box (food that doesn't need reheating; her pre-lunch snack should be packable too). Ashwin works from home. Separate lunches: one for Kelda, a different one for Ashwin. Dinner together."
   saturday: "Relaxed, happy to cook. Lunch together."
@@ -21,7 +21,7 @@ schedule:
 diet: "Omnivore, lean toward high protein."
 allergies: []
 dislikes: [olives, blue cheese, peanut butter spread]
-likes: [Mexican, Korean, Italian, soups, comfort food, Indian, stir fries, overnight oats]
+likes: [Mexican, Korean, Italian, soups, comfort food, Indian, stir fries, overnight oats, kerala food]
 
 # Standing requests in plain English, applied every week. Examples:
 #   - "Include a healthy snack each weekday we can take to work."
@@ -29,7 +29,8 @@ likes: [Mexican, Korean, Italian, soups, comfort food, Indian, stir fries, overn
 #   - "At least two vegetarian dinners."
 requests:
   - "More variety: no lunch or dinner recipe more than twice in the week, and no breakfast or snack more than 3 times. Mix cuisines across the week."
-  - "Ashwin loves Indian food: make his solo lunches at home (Tue/Thu/Fri) Indian, and include Indian food in some shared meals too."
+  - "We can plan the proteins for the month if that makes budget easy"
+  - "Ashwin loves Indian food: make his solo lunches at home (Tue/Thu/Fri) Indian or easy food, and include Indian food in some shared meals too."
 
 meal_prep_day: sunday
 max_weeknight_cook_minutes: 30
