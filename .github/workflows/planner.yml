@@ -12,6 +12,10 @@ on:
         type: choice
         options: [check, generate, refresh-prices, render-sample]
         default: check
+      force:
+        description: "generate only: replace this week's plan even if it already exists or is final"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -67,7 +71,12 @@ jobs:
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL || secrets.CLAUDE_MODEL }}
           NTFY_SERVER: ${{ vars.NTFY_SERVER || secrets.NTFY_SERVER }}
-        run: python -m planner ${{ steps.cmd.outputs.cmd }}
+          CMD: ${{ steps.cmd.outputs.cmd }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          args=("$CMD")
+          if [ "$CMD" = "generate" ] && [ "$FORCE" = "true" ]; then args+=(--force); fi
+          python -m planner "${args[@]}"
 
       - name: Upload sample PDF
         if: steps.cmd.outputs.cmd == 'render-sample'

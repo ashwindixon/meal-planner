@@ -75,6 +75,25 @@ def test_full_flow(env, monkeypatch):
     assert len(env["builds"]) == 2
 
 
+def test_generate_skips_existing_week_unless_forced(env, monkeypatch):
+    monkeypatch.setattr(cli.time, "time", lambda: 2_000_000_000)
+    cli.main(["generate", "--week", "2026-12-07"])
+    env["replies"] = [reply(1, "more soup")]
+    cli.main(["check"])
+    assert state()["revision"] == 2
+
+    cli.main(["generate", "--week", "2026-12-07"])     # duplicate trigger: plan under review is kept
+    assert state()["revision"] == 2 and len(env["builds"]) == 2
+
+    cli.main(["generate", "--week", "2026-12-07", "--force"])
+    s = state()
+    assert s["revision"] == 1 and s["feedback"] == [] and s["status"] == "awaiting_approval"
+    assert len(env["builds"]) == 3
+
+    cli.main(["generate", "--week", "2026-12-14"])     # next week is unaffected
+    assert state()["plan_id"] == "2026-12-14"
+
+
 def test_failed_regeneration_keeps_request_for_retry(env, monkeypatch):
     monkeypatch.setattr(cli.time, "time", lambda: 2_000_000_000)
     cli.main(["generate", "--week", "2026-12-07"])

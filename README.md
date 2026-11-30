@@ -86,7 +86,7 @@ python -m planner render-sample        # writes samples/sample.pdf from fake sam
 
 | Command | What it does |
 |---|---|
-| `generate [--week YYYY-MM-DD] [--force]` | draft next week's plan (revision 1) and push it |
+| `generate [--week YYYY-MM-DD] [--force]` | draft next week's plan (revision 1) and push it; skipped if that week's plan already exists unless forced (the **force** checkbox under Run workflow) |
 | `check` | process replies: regenerate, record approvals, or finalise and email |
 | `refresh-prices [--limit 60]` | refresh the oldest prices |
 | `render-sample [--out file.pdf]` | render the sample plan (no Claude, no network) |

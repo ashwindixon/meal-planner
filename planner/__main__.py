@@ -109,8 +109,11 @@ def new_state(plan_id: str, revision: int, info: dict, feedback: list[str], prev
 def cmd_generate(args) -> int:
     state = load_state()
     plan_id = args.week or next_monday().isoformat()
-    if state.get("plan_id") == plan_id and state.get("status") == "final" and not args.force:
-        print(f"plan {plan_id} is already final; use --force to regenerate")
+    # Skip if this week's plan already exists (final or awaiting approval), so a duplicate trigger
+    # (GitHub schedule + cron-job.org) can't replace a plan that is being reviewed.
+    if state.get("plan_id") == plan_id and not args.force:
+        print(f"plan {plan_id} already exists (r{state.get('revision')}, {state.get('status')}); "
+              "use --force (the 'force' checkbox in Actions) to regenerate")
         return 0
     info = build_revision(plan_id, 1, [], None)
     state = new_state(plan_id, 1, info, [], None)
