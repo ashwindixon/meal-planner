@@ -41,9 +41,13 @@ def run(prompt: str, *, allowed_tools: list[str] | None = None, model: str | Non
         cmd += ["--model", model]
     if allowed_tools:
         cmd += ["--allowedTools", ",".join(allowed_tools)]
+    env = os.environ.copy()
+    if env.get("CLAUDE_CODE_OAUTH_TOKEN"):
+        # A token pasted into a secret with a line break or space breaks the auth header.
+        env["CLAUDE_CODE_OAUTH_TOKEN"] = "".join(env["CLAUDE_CODE_OAUTH_TOKEN"].split())
     try:
         proc = subprocess.run(cmd, input=prompt, capture_output=True, text=True, encoding="utf-8",
-                              timeout=timeout)
+                              timeout=timeout, env=env)
     except subprocess.TimeoutExpired as e:
         raise ClaudeError(f"claude timed out after {timeout}s") from e
     if proc.returncode != 0:
