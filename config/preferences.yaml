@@ -10,11 +10,11 @@ meal_slots: [breakfast, pre-lunch snack, lunch, pre-dinner snack, dinner]
 
 # Free text per day: who is home, busy evenings, eating out, etc.
 schedule:
-  monday: "Both working from the office. Quick breakfast at home, lunch together (same packed lunch for both, easy to take to the office), dinner together at home."
-  tuesday: "Kelda goes to school and takes a lunch box (food that doesn't need reheating). Ashwin works from home. Separate lunches: one for Kelda, a different one for Ashwin. Dinner is together."
-  wednesday: "Late meeting, want something quick. Lunch together."
-  thursday: "Kelda goes to school and takes a lunch box (food that doesn't need reheating). Ashwin works from home. Separate lunches: one for Kelda, a different one for Ashwin. Dinner is together."
-  friday: "Kelda goes to school and takes a lunch box (food that doesn't need reheating). Ashwin works from home. Separate lunches: one for Kelda, a different one for Ashwin. Dinner is together."
+  monday: "Both at home (Ashwin works from home). All meals together."
+  tuesday: "Kelda is at school and takes a lunch box (food that doesn't need reheating; her pre-lunch snack should be packable too). Ashwin works from home. Separate lunches: one for Kelda, a different one for Ashwin. Dinner together."
+  wednesday: "Both at home (Ashwin works from home). Late meeting, want a quick dinner. Lunch together."
+  thursday: "Kelda is at school and takes a lunch box (food that doesn't need reheating; her pre-lunch snack should be packable too). Ashwin works from home. Separate lunches: one for Kelda, a different one for Ashwin. Dinner together."
+  friday: "Kelda is at school and takes a lunch box (food that doesn't need reheating; her pre-lunch snack should be packable too). Ashwin works from home. Separate lunches: one for Kelda, a different one for Ashwin. Dinner together."
   saturday: "Relaxed, happy to cook. Lunch together."
   sunday: "Meal prep day. Lunch together."
 
