@@ -1,15 +1,21 @@
 {
   "plan_id": "2026-12-07",
-  "revision": 1,
+  "revision": 2,
   "status": "awaiting_approval",
   "approvals": [],
-  "feedback": [],
-  "pdf": "plans/2026-12-07/plan-r1.pdf",
-  "plan_json": "plans/2026-12-07/plan-r1.json",
-  "estimated_total": 90.81,
+  "feedback": [
+    "Let's add something with shrimp for a day"
+  ],
+  "pdf": "plans/2026-12-07/plan-r2.pdf",
+  "plan_json": "plans/2026-12-07/plan-r2.json",
+  "estimated_total": 133.08,
   "weekly_budget": 115.38,
   "created_at": 1796068150,
-  "revised_at": 1796068150,
-  "last_message_id": null,
-  "seen_ids": []
+  "revised_at": 1796075795,
+  "last_message_id": "QUBL5TsWh5Gv",
+  "seen_ids": [
+    "Klfoft3meAbz",
+    "72wfM9Zqgl9f",
+    "QUBL5TsWh5Gv"
+  ]
 }
