@@ -1,0 +1,27 @@
+# Edit this by hand (the GitHub web editor works fine from a phone).
+
+people: [Alex, Sam]          # names used on the "Approve: <name>" buttons
+servings: 2                  # servings per meal (one per person)
+zip: "78701"                 # used for price lookups
+stores: [Walmart, H-E-B, Costco]
+monthly_budget: 800          # USD; weekly target = monthly * 12 / 52
+
+meal_slots: [breakfast, lunch, dinner]
+
+# Free text per day: who is home, busy evenings, eating out, etc.
+schedule:
+  monday: "Both working from the office; dinner only at home."
+  tuesday: "Normal day."
+  wednesday: "Late meeting, want something quick."
+  thursday: "Normal day."
+  friday: "Usually eat out for dinner."
+  saturday: "Relaxed, happy to cook."
+  sunday: "Meal prep day."
+
+diet: "Omnivore, lean toward high protein."
+allergies: []
+dislikes: [olives, blue cheese]
+likes: [Tex-Mex, Indian, stir fries, overnight oats]
+
+meal_prep_day: sunday
+max_weeknight_cook_minutes: 30

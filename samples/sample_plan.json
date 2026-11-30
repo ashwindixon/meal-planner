@@ -1,0 +1,117 @@
+{
+  "summary": "A prep-heavy week: Sunday batch-cooks overnight oats, chicken burrito bowls and chana masala, so weekday breakfasts, lunches and early-week dinners are grab-and-go. Thursday is a quick beef stir fry that doubles as Friday lunch, and the weekend has salmon traybakes and egg breakfasts.",
+  "days": [
+    {"day": "monday", "meals": [
+      {"slot": "breakfast", "recipe_id": "overnight-oats", "note": "from Sunday prep"},
+      {"slot": "lunch", "recipe_id": "chicken-burrito-bowls", "note": "from Sunday prep"},
+      {"slot": "dinner", "recipe_id": "chana-masala", "note": "reheat; 10 min"}]},
+    {"day": "tuesday", "meals": [
+      {"slot": "breakfast", "recipe_id": "overnight-oats", "note": ""},
+      {"slot": "lunch", "recipe_id": "chicken-burrito-bowls", "note": ""},
+      {"slot": "dinner", "recipe_id": "chana-masala", "note": ""}]},
+    {"day": "wednesday", "meals": [
+      {"slot": "breakfast", "recipe_id": "overnight-oats", "note": ""},
+      {"slot": "lunch", "recipe_id": "chicken-burrito-bowls", "note": ""},
+      {"slot": "dinner", "recipe_id": "chana-masala", "note": "late meeting: just reheat"}]},
+    {"day": "thursday", "meals": [
+      {"slot": "breakfast", "recipe_id": "overnight-oats", "note": ""},
+      {"slot": "lunch", "recipe_id": "chicken-burrito-bowls", "note": ""},
+      {"slot": "dinner", "recipe_id": "beef-stir-fry", "note": "25 min; pack half for Friday lunch"}]},
+    {"day": "friday", "meals": [
+      {"slot": "breakfast", "recipe_id": "overnight-oats", "note": ""},
+      {"slot": "lunch", "recipe_id": "beef-stir-fry", "note": "leftovers"},
+      {"slot": "dinner", "recipe_id": null, "note": "eating out"}]},
+    {"day": "saturday", "meals": [
+      {"slot": "breakfast", "recipe_id": "eggs-on-toast", "note": ""},
+      {"slot": "lunch", "recipe_id": "turkey-sandwiches", "note": ""},
+      {"slot": "dinner", "recipe_id": "sheet-pan-salmon", "note": ""}]},
+    {"day": "sunday", "meals": [
+      {"slot": "breakfast", "recipe_id": "eggs-on-toast", "note": ""},
+      {"slot": "lunch", "recipe_id": "turkey-sandwiches", "note": ""},
+      {"slot": "dinner", "recipe_id": "sheet-pan-salmon", "note": "after meal prep"}]}
+  ],
+  "recipes": [
+    {"id": "overnight-oats", "name": "Banana Honey Overnight Oats", "servings": 10,
+     "prep_minutes": 15, "cook_minutes": 0,
+     "ingredients": [
+       {"item": "rolled oats", "quantity": 500, "unit": "g", "display": "5 cups rolled oats"},
+       {"item": "milk", "quantity": 1200, "unit": "ml", "display": "5 cups milk"},
+       {"item": "greek yogurt", "quantity": 500, "unit": "g", "display": "2 cups Greek yogurt"},
+       {"item": "banana", "quantity": 5, "unit": "count", "display": "5 bananas"},
+       {"item": "honey", "quantity": 75, "unit": "ml", "display": "5 tbsp honey"}],
+     "steps": ["Mash the bananas in a large bowl.", "Stir in oats, milk, yogurt and honey.",
+               "Divide between 10 jars and refrigerate overnight."],
+     "storage": "Fridge up to 5 days in sealed jars."},
+    {"id": "chicken-burrito-bowls", "name": "Chicken Burrito Bowls", "servings": 8,
+     "prep_minutes": 20, "cook_minutes": 35,
+     "ingredients": [
+       {"item": "chicken thighs", "quantity": 1200, "unit": "g", "display": "2.6 lb boneless chicken thighs"},
+       {"item": "rice", "quantity": 600, "unit": "g", "display": "3 cups long-grain rice"},
+       {"item": "black beans", "quantity": 850, "unit": "g", "display": "2 cans (15 oz) black beans"},
+       {"item": "salsa", "quantity": 450, "unit": "g", "display": "16 oz jar salsa"},
+       {"item": "cheddar cheese", "quantity": 200, "unit": "g", "display": "2 cups shredded cheddar"},
+       {"item": "lime", "quantity": 2, "unit": "count", "display": "2 limes"},
+       {"item": "chili powder", "quantity": 10, "unit": "g", "display": "1 tbsp chili powder"},
+       {"item": "cumin", "quantity": 5, "unit": "g", "display": "2 tsp cumin"}],
+     "steps": ["Cook the rice.", "Season chicken with chili powder, cumin and salt; roast at 425°F for 25 minutes.",
+               "Slice chicken, warm beans, and divide everything between 8 containers with salsa, cheese and lime."],
+     "storage": "Fridge up to 4 days; add salsa just before eating."},
+    {"id": "chana-masala", "name": "Chana Masala with Spinach", "servings": 6,
+     "prep_minutes": 15, "cook_minutes": 35,
+     "ingredients": [
+       {"item": "chickpeas", "quantity": 1300, "unit": "g", "display": "3 cans (15 oz) chickpeas"},
+       {"item": "diced tomatoes", "quantity": 800, "unit": "g", "display": "2 cans (14.5 oz) diced tomatoes"},
+       {"item": "yellow onion", "quantity": 2, "unit": "count", "display": "2 onions"},
+       {"item": "ginger", "quantity": 30, "unit": "g", "display": "2 in piece of ginger"},
+       {"item": "garam masala", "quantity": 15, "unit": "g", "display": "2 tbsp garam masala"},
+       {"item": "spinach", "quantity": 300, "unit": "g", "display": "10 oz baby spinach"},
+       {"item": "rice", "quantity": 400, "unit": "g", "display": "2 cups basmati rice"}],
+     "steps": ["Saute onion and ginger in oil until soft.", "Add garam masala, then tomatoes and chickpeas; simmer 20 minutes.",
+               "Stir in spinach until wilted. Serve with rice."],
+     "storage": "Fridge up to 4 days; freezes well."},
+    {"id": "beef-stir-fry", "name": "Beef & Broccoli Stir Fry", "servings": 4,
+     "prep_minutes": 10, "cook_minutes": 15,
+     "ingredients": [
+       {"item": "flank steak", "quantity": 700, "unit": "g", "display": "1.5 lb flank steak"},
+       {"item": "broccoli", "quantity": 600, "unit": "g", "display": "2 heads broccoli"},
+       {"item": "bell pepper", "quantity": 2, "unit": "count", "display": "2 bell peppers"},
+       {"item": "soy sauce", "quantity": 60, "unit": "ml", "display": "1/4 cup soy sauce"},
+       {"item": "rice", "quantity": 300, "unit": "g", "display": "1.5 cups rice"}],
+     "steps": ["Start the rice.", "Slice steak thinly against the grain; sear in batches.",
+               "Stir fry broccoli and pepper, return beef, add soy sauce."],
+     "storage": "Fridge up to 3 days."},
+    {"id": "eggs-on-toast", "name": "Eggs on Sourdough with Avocado", "servings": 4,
+     "prep_minutes": 5, "cook_minutes": 10,
+     "ingredients": [
+       {"item": "eggs", "quantity": 8, "unit": "count", "display": "8 eggs"},
+       {"item": "sourdough bread", "quantity": 300, "unit": "g", "display": "4 thick slices sourdough"},
+       {"item": "avocado", "quantity": 2, "unit": "count", "display": "2 avocados"}],
+     "steps": ["Toast the bread.", "Fry or scramble eggs.", "Top toast with smashed avocado and eggs."],
+     "storage": "Best fresh."},
+    {"id": "turkey-sandwiches", "name": "Turkey & Cheddar Sandwiches", "servings": 4,
+     "prep_minutes": 10, "cook_minutes": 0,
+     "ingredients": [
+       {"item": "sliced turkey", "quantity": 400, "unit": "g", "display": "14 oz deli turkey"},
+       {"item": "sourdough bread", "quantity": 400, "unit": "g", "display": "8 slices sourdough"},
+       {"item": "cheddar cheese", "quantity": 100, "unit": "g", "display": "4 slices cheddar"},
+       {"item": "lettuce", "quantity": 1, "unit": "count", "display": "1 head romaine"}],
+     "steps": ["Layer turkey, cheddar and lettuce on bread."],
+     "storage": "Assemble fresh."},
+    {"id": "sheet-pan-salmon", "name": "Sheet-Pan Salmon, Potatoes & Green Beans", "servings": 4,
+     "prep_minutes": 10, "cook_minutes": 30,
+     "ingredients": [
+       {"item": "salmon fillets", "quantity": 680, "unit": "g", "display": "1.5 lb salmon"},
+       {"item": "baby potatoes", "quantity": 900, "unit": "g", "display": "2 lb baby potatoes"},
+       {"item": "green beans", "quantity": 450, "unit": "g", "display": "1 lb green beans"},
+       {"item": "lemon", "quantity": 2, "unit": "count", "display": "2 lemons"},
+       {"item": "olive oil", "quantity": 45, "unit": "ml", "display": "3 tbsp olive oil"}],
+     "steps": ["Roast halved potatoes at 425°F for 15 minutes.", "Add beans and salmon, drizzle oil and lemon; roast 12–15 minutes more."],
+     "storage": "Cook half each night for best texture."}
+  ],
+  "prep_plan": [
+    "Sunday 2:00 - start rice (1 kg total for bowls and chana masala).",
+    "Sunday 2:10 - roast chicken thighs; meanwhile cook chana masala on the stove.",
+    "Sunday 3:00 - assemble 8 burrito bowls and 10 jars of overnight oats.",
+    "Thursday - cook stir fry fresh; pack half for Friday lunch."
+  ]
+}

@@ -1,0 +1,16 @@
+from planner import grocery, report
+
+
+def test_clean_handles_unicode():
+    assert report.clean("“Café” – 425°F … ½ cup → 🍳") == '"Café" - 425°F ... ½ cup -> ?'
+    report.clean("anything").encode("latin-1")
+
+
+def test_render_sample_pdf(tmp_path, sample_plan, prefs, pantry, sample_book):
+    g = grocery.build(sample_plan, prefs, pantry, sample_book)
+    out = report.render(sample_plan, g, prefs, tmp_path / "plan-r1.pdf", plan_id="2026-12-07", revision=1,
+                        warnings=["a warning with ✓ unicode"], feedback=["less spicy — please"])
+    data = out.read_bytes()
+    assert data.startswith(b"%PDF")
+    assert len(data) > 5000
+    assert b"google.com/search" in data  # photo links

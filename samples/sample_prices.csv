@@ -1,0 +1,37 @@
+store,item,package_qty,unit,price,updated,source_url
+Walmart,rolled oats,1190.7,g,3.98,2026-01-01,https://example.com/fake-sample-price
+Costco,rolled oats,4540,g,11.49,2026-01-01,https://example.com/fake-sample-price
+Walmart,milk,3785.4,ml,3.12,2026-01-01,https://example.com/fake-sample-price
+H-E-B,milk,3785.4,ml,2.98,2026-01-01,https://example.com/fake-sample-price
+Walmart,greek yogurt,907.2,g,4.97,2026-01-01,https://example.com/fake-sample-price
+Walmart,banana,1,count,0.27,2026-01-01,https://example.com/fake-sample-price
+H-E-B,banana,1,count,0.25,2026-01-01,https://example.com/fake-sample-price
+Walmart,honey,354.9,ml,4.48,2026-01-01,https://example.com/fake-sample-price
+H-E-B,chicken thighs,1360.8,g,7.48,2026-01-01,https://example.com/fake-sample-price
+Costco,chicken thighs,2721.6,g,13.99,2026-01-01,https://example.com/fake-sample-price
+Walmart,black beans,425,g,0.88,2026-01-01,https://example.com/fake-sample-price
+Walmart,salsa,453.6,g,2.67,2026-01-01,https://example.com/fake-sample-price
+H-E-B,cheddar cheese,226.8,g,2.48,2026-01-01,https://example.com/fake-sample-price
+Walmart,lime,1,count,0.25,2026-01-01,https://example.com/fake-sample-price
+Walmart,chickpeas,439,g,0.92,2026-01-01,https://example.com/fake-sample-price
+Walmart,diced tomatoes,411,g,0.98,2026-01-01,https://example.com/fake-sample-price
+H-E-B,yellow onion,1,count,0.68,2026-01-01,https://example.com/fake-sample-price
+H-E-B,ginger,100,g,0.85,2026-01-01,https://example.com/fake-sample-price
+Walmart,spinach,283.5,g,2.48,2026-01-01,https://example.com/fake-sample-price
+Walmart,rice,907.2,g,2.27,2026-01-01,https://example.com/fake-sample-price
+H-E-B,flank steak,680.4,g,11.99,2026-01-01,https://example.com/fake-sample-price
+Walmart,broccoli,1,count,1.78,2026-01-01,https://example.com/fake-sample-price
+H-E-B,broccoli,340,g,1.98,2026-01-01,https://example.com/fake-sample-price
+Walmart,bell pepper,1,count,0.88,2026-01-01,https://example.com/fake-sample-price
+Walmart,soy sauce,444,ml,2.18,2026-01-01,https://example.com/fake-sample-price
+Costco,eggs,24,count,6.49,2026-01-01,https://example.com/fake-sample-price
+Walmart,eggs,12,count,3.27,2026-01-01,https://example.com/fake-sample-price
+H-E-B,sourdough bread,680,g,3.98,2026-01-01,https://example.com/fake-sample-price
+Walmart,avocado,1,count,0.78,2026-01-01,https://example.com/fake-sample-price
+H-E-B,sliced turkey,454,g,5.98,2026-01-01,https://example.com/fake-sample-price
+Walmart,lettuce,1,count,1.98,2026-01-01,https://example.com/fake-sample-price
+Costco,salmon fillets,1360.8,g,22.99,2026-01-01,https://example.com/fake-sample-price
+H-E-B,salmon fillets,454,g,9.98,2026-01-01,https://example.com/fake-sample-price
+Walmart,baby potatoes,680.4,g,3.47,2026-01-01,https://example.com/fake-sample-price
+Walmart,green beans,340,g,1.98,2026-01-01,https://example.com/fake-sample-price
+Walmart,lemon,1,count,0.58,2026-01-01,https://example.com/fake-sample-price
