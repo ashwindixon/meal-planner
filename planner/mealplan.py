@@ -14,7 +14,10 @@ SCHEMA_TEXT = """{
   "days": [   // exactly 7, Monday first
     {"day": "monday",
      "meals": [ {"slot": "<one of the meal slots>", "recipe_id": "<id from recipes, or null if eating out/skipped>",
-                 "note": "e.g. 'leftovers from Sunday prep' or 'eating out'"} ]}
+                 "note": "e.g. 'leftovers from Sunday prep' or 'eating out'"},
+                // when people eat different things at a slot, one entry per person with "for":
+                {"slot": "lunch", "for": ["<person>"], "recipe_id": "...", "note": "packed lunch box"},
+                {"slot": "lunch", "for": ["<other person>"], "recipe_id": "...", "note": "at home"} ]}
   ],
   "recipes": [
     {"id": "short-kebab-id", "name": "Recipe name", "servings": 6,
@@ -52,9 +55,15 @@ def build_prompt(prefs: Preferences, pantry: Pantry, price_items: list[str], wee
         f"{prefs.max_weeknight_cook_minutes} minutes of active time; heavier cooking belongs on the prep day.",
         f"Weekly grocery budget: about ${prefs.weekly_budget:.0f} across {', '.join(prefs.stores)} near ZIP {prefs.zip}. "
         "Keep the ingredient list compact by reusing ingredients across recipes.",
-        "Build the week around meal prep and leftovers: cook a few larger batches and reuse them across "
-        "several slots (the same recipe_id can appear in many slots). Each recipe is cooked once, so its "
-        "'servings' must cover every slot that uses it (slots x servings per meal).",
+        "Use meal prep and leftovers to keep weeknights easy: some recipes can be batch-cooked and reused "
+        "across slots (the same recipe_id can appear in several slots). Each recipe is cooked once, so its "
+        "'servings' must cover every slot that uses it (slots x servings per meal; a per-person meal "
+        f"uses {prefs.servings / len(prefs.people):g} serving per person).",
+        "If the schedule says people eat separately at a slot, give that slot one entry per person with a "
+        f"'for' list (names: {', '.join(prefs.people)}), each with its own recipe; together the entries must "
+        "cover everyone exactly once. Otherwise give one shared entry without 'for'.",
+        "The standing requests and requested changes take priority over the general guidance above "
+        "(e.g. a variety request limits how often a batch is reused).",
         f"Already in the pantry (use these up where sensible): {', '.join(pantry_items) or 'nothing listed'}.",
         f"Pantry staples we always have: {', '.join(pantry.staples) or 'none'}.",
         "Ingredient names: reuse these exact names when they fit, so prices can be matched: "
@@ -74,6 +83,42 @@ def build_prompt(prefs: Preferences, pantry: Pantry, price_items: list[str], wee
                      + "\n".join(f"- {e}" for e in errors))
     parts.append("Reply with ONLY one JSON object, no prose, in this shape:\n" + SCHEMA_TEXT)
     return "\n\n".join(parts)
+
+
+def _check_people_split(day: str, slot: str, entries: list[dict], people: list[str]) -> list[str]:
+    """A slot is either one shared meal, or one meal per person/group with a 'for' list covering everyone once.
+
+    Normalises each entry's 'for' to the names in preferences.
+    """
+    if len(entries) == 1 and not entries[0].get("for"):
+        entries[0].pop("for", None)
+        return []
+    if any(not isinstance(m.get("for"), list) or not m["for"] for m in entries):
+        return [f"{day} {slot}: has {len(entries)} entries, so each needs a 'for' list of people"]
+    errors = []
+    lookup = {p.lower(): p for p in people}
+    covered: list[str] = []
+    for m in entries:
+        names = m["for"]
+        resolved = []
+        for n in names:
+            p = lookup.get(str(n).strip().lower())
+            if p is None:
+                errors.append(f"{day} {slot}: unknown person {n!r} in 'for' (people: {', '.join(people)})")
+            else:
+                resolved.append(p)
+        m["for"] = resolved
+        covered += resolved
+    if not errors:
+        dupes = sorted({p for p in covered if covered.count(p) > 1})
+        missing = [p for p in people if p not in covered]
+        if dupes:
+            errors.append(f"{day} {slot}: {', '.join(dupes)} assigned more than one meal")
+        if missing:
+            errors.append(f"{day} {slot}: no meal for {', '.join(missing)}")
+    if len(entries) == 1 and not errors:
+        entries[0].pop("for", None)  # 'for' covering everyone is just a shared meal
+    return errors
 
 
 def _is_num(v) -> bool:
@@ -149,7 +194,7 @@ def validate(plan, prefs: Preferences) -> tuple[list[str], list[str]]:
             errors.append(f"{day_name}: must be an object with a 'meals' list")
             continue
         d.setdefault("day", day_name)
-        seen = set()
+        by_slot: dict[str, list[dict]] = {}
         for m in d["meals"]:
             if not isinstance(m, dict):
                 errors.append(f"{day_name}: each meal must be an object")
@@ -158,23 +203,25 @@ def validate(plan, prefs: Preferences) -> tuple[list[str], list[str]]:
             slot = " ".join(str(m.get("slot") or "").lower().split())
             if not slot:
                 errors.append(f"{day_name}: every meal needs a 'slot'")
-            elif slot in seen:
-                errors.append(f"{day_name}: slot '{slot}' appears twice")
             m["slot"] = slot
-            seen.add(slot)
-            rid = m.get("recipe_id")
-            if rid in (None, ""):
-                m["recipe_id"] = None
-                if not m.get("note"):
-                    errors.append(f"{day_name} {slot}: no recipe_id, so a note explaining why is required")
-            elif rid not in recipe_by_id:
-                errors.append(f"{day_name} {slot}: recipe_id '{rid}' is not in recipes")
-            else:
-                uses[rid] += 1
+            by_slot.setdefault(slot, []).append(m)
             if not isinstance(m.get("note"), str):
                 m["note"] = ""
+        for slot, entries in by_slot.items():
+            errors.extend(_check_people_split(day_name, slot, entries, prefs.people))
+            for m in entries:
+                rid = m.get("recipe_id")
+                if rid in (None, ""):
+                    m["recipe_id"] = None
+                    if not m.get("note"):
+                        errors.append(f"{day_name} {slot}: no recipe_id, so a note explaining why is required")
+                elif rid not in recipe_by_id:
+                    errors.append(f"{day_name} {slot}: recipe_id '{rid}' is not in recipes")
+                else:
+                    # A per-person meal uses only that person's share of the slot's servings.
+                    uses[rid] += len(m["for"]) / len(prefs.people) if m.get("for") else 1
         for s in slots_lower:
-            if s not in seen:
+            if s not in by_slot:
                 errors.append(f"{day_name}: missing meal slot '{s}'")
 
     prep = plan.get("prep_plan")
@@ -184,9 +231,9 @@ def validate(plan, prefs: Preferences) -> tuple[list[str], list[str]]:
     if not errors:
         for rid, n in uses.items():
             needed = n * prefs.servings
-            if recipe_by_id[rid]["servings"] < needed:
+            if recipe_by_id[rid]["servings"] < needed - 1e-9:
                 warnings.append(f"'{recipe_by_id[rid]['name']}' makes {recipe_by_id[rid]['servings']} servings "
-                                f"but fills {n} slots ({needed} servings)")
+                                f"but fills {n:g} slots ({needed:g} servings)")
         for rid, r in recipe_by_id.items():
             if rid not in uses:
                 warnings.append(f"recipe '{r.get('name')}' is not used in any meal")

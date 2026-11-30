@@ -11,12 +11,12 @@ meal_slots: [breakfast, pre-lunch snack, lunch, pre-dinner snack, dinner]
 # Free text per day: who is home, busy evenings, eating out, etc.
 schedule:
   monday: "Both working from the office; dinner only at home."
-  tuesday: "Kelda goes to school in the morning would prefer food which doesn't require reheating and takes a lunch box. Ashwin works from home. Dinner is together"
-  wednesday: "Late meeting, want something quick."
-  thursday: "Kelda goes to school in the morning would prefer food which doesn't require reheating and takes a lunch box. Ashwin works from home. Dinner is together"
-  friday: "Kelda goes to school in the morning would prefer food which doesn't require reheating and takes a lunch box. Ashwin works from home. Dinner is together"
-  saturday: "Relaxed, happy to cook."
-  sunday: "Meal prep day."
+  tuesday: "Kelda goes to school and takes a lunch box (food that doesn't need reheating). Ashwin works from home. Separate lunches: one for Kelda, a different one for Ashwin. Dinner is together."
+  wednesday: "Late meeting, want something quick. Lunch together."
+  thursday: "Kelda goes to school and takes a lunch box (food that doesn't need reheating). Ashwin works from home. Separate lunches: one for Kelda, a different one for Ashwin. Dinner is together."
+  friday: "Kelda goes to school and takes a lunch box (food that doesn't need reheating). Ashwin works from home. Separate lunches: one for Kelda, a different one for Ashwin. Dinner is together."
+  saturday: "Relaxed, happy to cook. Lunch together."
+  sunday: "Meal prep day. Lunch together."
 
 diet: "Omnivore, lean toward high protein."
 allergies: []
@@ -27,7 +27,9 @@ likes: [Mexican, Korean, Italian, soups, comfort food, Indian, stir fries, overn
 #   - "Include a healthy snack each weekday we can take to work."
 #   - "A small dessert on Friday and Saturday."
 #   - "At least two vegetarian dinners."
-requests: []
+requests:
+  - "More variety: no lunch or dinner recipe more than twice in the week, and no breakfast or snack more than 3 times. Mix cuisines across the week."
+  - "Ashwin loves Indian food: make his solo lunches at home (Tue/Thu/Fri) Indian, and include Indian food in some shared meals too."
 
 meal_prep_day: sunday
 max_weeknight_cook_minutes: 30

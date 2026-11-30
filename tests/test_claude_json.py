@@ -67,8 +67,50 @@ def test_extra_slots_allowed_but_regular_slots_still_required(sample_plan, prefs
     plan["days"][0]["meals"].append({"slot": "snack", "recipe_id": None, "note": "dup"})
     plan["days"][1]["meals"] = [m for m in plan["days"][1]["meals"] if m["slot"] != "lunch"]
     text = "\n".join(mealplan.validate(plan, prefs)[0])
-    assert "slot 'snack' appears twice" in text
+    assert "monday snack: has 2 entries, so each needs a 'for' list" in text
     assert "tuesday: missing meal slot 'lunch'" in text
+
+
+def _split_lunch(plan, day, entries):
+    plan["days"][day]["meals"] = [m for m in plan["days"][day]["meals"] if m["slot"] != "lunch"] + entries
+
+
+def test_per_person_meals_valid_and_count_half_servings(sample_plan, prefs):
+    plan = copy.deepcopy(sample_plan)
+    # Tuesday: Alex has burrito bowl, Sam has stir fry; burrito bowls now fill 3.5 slots -> 7 servings needed
+    _split_lunch(plan, 1, [
+        {"slot": "lunch", "for": ["alex"], "recipe_id": "chicken-burrito-bowls", "note": "at home"},
+        {"slot": "Lunch", "for": ["Sam"], "recipe_id": "beef-stir-fry", "note": "lunch box"},
+    ])
+    plan["recipes"][3]["servings"] = 5  # stir fry: 2 slots + half slot = 5 servings
+    errors, warnings = mealplan.validate(plan, prefs)
+    assert errors == [] and warnings == []
+    tue = [m for m in plan["days"][1]["meals"] if m["slot"] == "lunch"]
+    assert [m["for"] for m in tue] == [["Alex"], ["Sam"]]   # names normalised
+
+
+def test_per_person_meals_must_cover_everyone_once(sample_plan, prefs):
+    plan = copy.deepcopy(sample_plan)
+    _split_lunch(plan, 1, [
+        {"slot": "lunch", "for": ["Alex"], "recipe_id": "chicken-burrito-bowls"},
+        {"slot": "lunch", "for": ["Alex"], "recipe_id": "beef-stir-fry"},
+    ])
+    _split_lunch(plan, 2, [
+        {"slot": "lunch", "recipe_id": "chicken-burrito-bowls"},
+        {"slot": "lunch", "recipe_id": "beef-stir-fry"},
+    ])
+    _split_lunch(plan, 3, [{"slot": "lunch", "for": ["Bob"], "recipe_id": "beef-stir-fry"}])
+    text = "\n".join(mealplan.validate(plan, prefs)[0])
+    assert "tuesday lunch: Alex assigned more than one meal" in text
+    assert "wednesday lunch: has 2 entries, so each needs a 'for' list" in text
+    assert "thursday lunch: unknown person 'Bob'" in text
+
+
+def test_for_covering_everyone_is_a_shared_meal(sample_plan, prefs):
+    plan = copy.deepcopy(sample_plan)
+    plan["days"][0]["meals"][1]["for"] = ["Alex", "Sam"]
+    assert mealplan.validate(plan, prefs)[0] == []
+    assert "for" not in plan["days"][0]["meals"][1]
 
 
 def test_prompt_includes_requests(prefs, pantry):

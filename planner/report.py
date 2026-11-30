@@ -147,17 +147,20 @@ def render(plan: dict, grocery: GroceryList, prefs: Preferences, out_path: Path,
         for i, day in enumerate(plan.get("days", [])):
             row = table.row()
             row.cell(clean(DAYS[i].title() if i < 7 else day.get("day", "")))
-            by_slot = {str(m.get("slot", "")).lower(): m for m in day.get("meals", [])}
+            by_slot: dict[str, list[dict]] = {}
+            for m in day.get("meals", []):
+                by_slot.setdefault(str(m.get("slot", "")).lower(), []).append(m)
             for s in slots:
-                m = by_slot.get(s.lower())
-                if not m:
-                    row.cell("")
-                    continue
-                r = recipes.get(m.get("recipe_id"))
-                text = r["name"] if r else "-"
-                if m.get("note"):
-                    text += f"\n({m['note']})"
-                row.cell(clean(text))
+                parts = []
+                for m in by_slot.get(s.lower(), []):
+                    r = recipes.get(m.get("recipe_id"))
+                    text = r["name"] if r else "-"
+                    if m.get("for"):  # per-person meal
+                        text = f"{', '.join(m['for'])}: {text}"
+                    if m.get("note"):
+                        text += f" ({m['note']})"
+                    parts.append(text)
+                row.cell(clean("\n".join(parts)))
 
     # --- Prep plan
     if plan.get("prep_plan"):
