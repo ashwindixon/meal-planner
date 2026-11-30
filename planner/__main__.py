@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import dataclasses
 import datetime as dt
 import json
 import sys
@@ -209,6 +210,9 @@ def cmd_render_sample(args) -> int:
     pantry = settings.load_pantry()
     book = PriceBook.load(settings.SAMPLES_DIR / "sample_prices.csv")
     plan = json.loads((settings.SAMPLES_DIR / "sample_plan.json").read_text(encoding="utf-8"))
+    # The sample has its own fixed slots; don't fail just because preferences.yaml uses different ones.
+    sample_slots = list(dict.fromkeys(m["slot"] for d in plan["days"] for m in d["meals"]))
+    prefs = dataclasses.replace(prefs, meal_slots=sample_slots)
     errors, warnings = mealplan.validate(plan, prefs)
     if errors:
         print("sample plan is invalid:\n" + "\n".join(errors), file=sys.stderr)

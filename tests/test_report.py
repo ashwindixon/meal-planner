@@ -14,3 +14,10 @@ def test_render_sample_pdf(tmp_path, sample_plan, prefs, pantry, sample_book):
     assert data.startswith(b"%PDF")
     assert len(data) > 5000
     assert b"google.com/search" in data  # photo links
+
+
+def test_render_with_extra_snack_slot(tmp_path, sample_plan, prefs, pantry, sample_book):
+    sample_plan["days"][2]["meals"].append({"slot": "snack", "recipe_id": "overnight-oats", "note": "requested"})
+    g = grocery.build(sample_plan, prefs, pantry, sample_book)
+    out = report.render(sample_plan, g, prefs, tmp_path / "p.pdf", plan_id="2026-12-07", revision=2)
+    assert out.read_bytes().startswith(b"%PDF")

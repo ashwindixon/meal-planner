@@ -38,6 +38,7 @@ class Preferences:
     allergies: list[str] = field(default_factory=list)
     dislikes: list[str] = field(default_factory=list)
     likes: list[str] = field(default_factory=list)
+    requests: list[str] = field(default_factory=list)  # standing free-text asks, e.g. "a dessert most nights"
     meal_prep_day: str = "sunday"
     max_weeknight_cook_minutes: int = 30
 
@@ -50,7 +51,7 @@ class Preferences:
         def as_list(v):
             if v is None:
                 return []
-            return [str(x) for x in v] if isinstance(v, list) else [str(v)]
+            return [str(x) for x in v if x is not None] if isinstance(v, list) else [str(v)]
 
         people = as_list(d.get("people"))
         if not people:
@@ -73,6 +74,7 @@ class Preferences:
             allergies=as_list(d.get("allergies")),
             dislikes=as_list(d.get("dislikes")),
             likes=as_list(d.get("likes")),
+            requests=[r.strip() for r in as_list(d.get("requests")) if r.strip()],
             meal_prep_day=str(d.get("meal_prep_day") or "sunday").lower(),
             max_weeknight_cook_minutes=int(d.get("max_weeknight_cook_minutes") or 30),
         )

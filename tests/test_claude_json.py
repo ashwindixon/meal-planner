@@ -56,6 +56,37 @@ def test_validate_catches_problems(sample_plan, prefs):
     assert "note explaining why" in text
 
 
+def test_extra_slots_allowed_but_regular_slots_still_required(sample_plan, prefs):
+    plan = copy.deepcopy(sample_plan)
+    plan["days"][0]["meals"].append({"slot": " Snack ", "recipe_id": "overnight-oats", "note": "requested"})
+    plan["recipes"][0]["servings"] = 12
+    errors, _ = mealplan.validate(plan, prefs)
+    assert errors == []
+    assert plan["days"][0]["meals"][-1]["slot"] == "snack"
+
+    plan["days"][0]["meals"].append({"slot": "snack", "recipe_id": None, "note": "dup"})
+    plan["days"][1]["meals"] = [m for m in plan["days"][1]["meals"] if m["slot"] != "lunch"]
+    text = "\n".join(mealplan.validate(plan, prefs)[0])
+    assert "slot 'snack' appears twice" in text
+    assert "tuesday: missing meal slot 'lunch'" in text
+
+
+def test_prompt_includes_requests(prefs, pantry):
+    prefs.requests = ["A small dessert on Friday"]
+    prompt = mealplan.build_prompt(prefs, pantry, [], "2026-12-07", feedback=["add snacks this week"])
+    assert "- A small dessert on Friday" in prompt
+    assert "- add snacks this week" in prompt
+    assert "extra slot" in prompt
+
+
+def test_requests_parsing():
+    from planner import settings
+    base = {"people": ["A"], "stores": ["Walmart"], "meal_slots": ["dinner"]}
+    assert settings.Preferences.from_dict({**base, "requests": "one dessert"}).requests == ["one dessert"]
+    assert settings.Preferences.from_dict({**base, "requests": ["x", " ", None]}).requests == ["x"]
+    assert settings.Preferences.from_dict(base).requests == []
+
+
 def test_validate_warns_on_short_servings(sample_plan, prefs):
     plan = copy.deepcopy(sample_plan)
     plan["recipes"][0]["servings"] = 4  # oats fill 5 slots x 2

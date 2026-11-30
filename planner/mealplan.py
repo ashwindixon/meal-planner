@@ -39,12 +39,15 @@ def build_prompt(prefs: Preferences, pantry: Pantry, price_items: list[str], wee
     parts = [
         f"You are planning a week of home cooking (Monday {week_of} to Sunday) for "
         f"{len(prefs.people)} people: {', '.join(prefs.people)}. Each meal is {prefs.servings} servings.",
-        f"Meal slots to fill every day: {', '.join(prefs.meal_slots)}.",
+        f"Meal slots to fill every day: {', '.join(prefs.meal_slots)}. If the standing requests or "
+        "requested changes ask for something extra (e.g. snacks, dessert), add it as an extra slot with a "
+        "short lowercase name like 'snack' or 'dessert', only on the days it is wanted.",
         f"Schedule:\n{schedule}",
         f"Diet: {prefs.diet or 'no restrictions'}",
         f"Allergies (never use): {', '.join(prefs.allergies) or 'none'}",
         f"Dislikes (avoid): {', '.join(prefs.dislikes) or 'none'}",
         f"Likes: {', '.join(prefs.likes) or 'anything'}",
+        "Standing requests (apply every week):\n" + ("\n".join(f"- {r}" for r in prefs.requests) or "- none"),
         f"Meal-prep day: {prefs.meal_prep_day.title()}. Weeknight (Mon-Fri) cooking must take at most "
         f"{prefs.max_weeknight_cook_minutes} minutes of active time; heavier cooking belongs on the prep day.",
         f"Weekly grocery budget: about ${prefs.weekly_budget:.0f} across {', '.join(prefs.stores)} near ZIP {prefs.zip}. "
@@ -151,9 +154,13 @@ def validate(plan, prefs: Preferences) -> tuple[list[str], list[str]]:
             if not isinstance(m, dict):
                 errors.append(f"{day_name}: each meal must be an object")
                 continue
-            slot = str(m.get("slot", "")).lower()
-            if slot not in slots_lower:
-                errors.append(f"{day_name}: unknown slot {m.get('slot')!r} (allowed: {', '.join(prefs.meal_slots)})")
+            # Slots beyond meal_slots (e.g. "snack" from a request) are allowed as extras.
+            slot = " ".join(str(m.get("slot") or "").lower().split())
+            if not slot:
+                errors.append(f"{day_name}: every meal needs a 'slot'")
+            elif slot in seen:
+                errors.append(f"{day_name}: slot '{slot}' appears twice")
+            m["slot"] = slot
             seen.add(slot)
             rid = m.get("recipe_id")
             if rid in (None, ""):
@@ -191,7 +198,7 @@ def generate(prefs: Preferences, pantry: Pantry, price_items: list[str], week_of
              previous_plan: dict | None = None, runner=claude_cli.run) -> tuple[dict, list[str]]:
     """Ask Claude for a plan; retry once with the validation errors if it is invalid."""
     errors: list[str] | None = None
-    for attempt in range(2):
+    for _ in range(2):
         prompt = build_prompt(prefs, pantry, price_items, week_of, feedback, previous_plan, errors)
         text = runner(prompt, model=model or None)
         try:

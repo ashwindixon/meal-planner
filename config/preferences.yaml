@@ -23,5 +23,11 @@ allergies: []
 dislikes: [olives, blue cheese, peanut butter spread]
 likes: [Mexican, Korean, Italian, soups, comfort food, Indian, stir fries, overnight oats]
 
+# Standing requests in plain English, applied every week. Examples:
+#   - "Include a healthy snack each weekday we can take to work."
+#   - "A small dessert on Friday and Saturday."
+#   - "At least two vegetarian dinners."
+requests: []
+
 meal_prep_day: sunday
 max_weeknight_cook_minutes: 30

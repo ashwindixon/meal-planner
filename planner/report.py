@@ -128,7 +128,12 @@ def render(plan: dict, grocery: GroceryList, prefs: Preferences, out_path: Path,
 
     # --- Week grid
     pdf.h2("The week")
-    slots = prefs.meal_slots
+    slots = list(prefs.meal_slots)
+    for day in plan.get("days", []):  # extra slots (e.g. snack) after the regular ones, in first-seen order
+        for m in day.get("meals", []):
+            s = str(m.get("slot", ""))
+            if s and s.lower() not in {x.lower() for x in slots}:
+                slots.append(s)
     width = pdf.epw
     day_w = 24
     slot_w = (width - day_w) / len(slots)
