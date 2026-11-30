@@ -7,9 +7,12 @@ staples:
   - garlic powder
   - cumin
   - chili powder
+  - spices
+  
 
 # items: what we already have; subtracted from the grocery list.
 # unit may be g, kg, oz, lb, ml, l, cup, tbsp, tsp, count, dozen, ...
 items:
   - {item: rice, quantity: 1, unit: kg}
   - {item: eggs, quantity: 6, unit: count}
+  - {item: shrimps, quantity: 1.5, unit: pound}
