@@ -1,15 +1,21 @@
 {
   "plan_id": "2026-12-21",
-  "revision": 1,
+  "revision": 2,
   "status": "awaiting_approval",
   "approvals": [],
-  "feedback": [],
-  "pdf": "plans/2026-12-21/plan-r1.pdf",
-  "plan_json": "plans/2026-12-21/plan-r1.json",
-  "estimated_total": 172.86,
+  "feedback": [
+    "Me and kelda are going to have all our meals together. We will need meals till Wednesday lunch. We will be out till Saturday",
+    "triggered"
+  ],
+  "pdf": "plans/2026-12-21/plan-r2.pdf",
+  "plan_json": "plans/2026-12-21/plan-r2.json",
+  "estimated_total": 125.53,
   "weekly_budget": 115.38,
   "created_at": 1797707036,
-  "revised_at": 1797707036,
-  "last_message_id": null,
-  "seen_ids": []
+  "revised_at": 1797712280,
+  "last_message_id": "L3uvioa9yiZD",
+  "seen_ids": [
+    "a3DlW3xscvfQ",
+    "L3uvioa9yiZD"
+  ]
 }
