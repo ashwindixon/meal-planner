@@ -33,10 +33,10 @@ Costco,cabbage,3628.74,g,6.49,2026-12-02,https://app.warehouserunner.com/costco/
 H-E-B,cabbage,1247.38,g,2.34,2026-12-02,https://www.heb.com/product-detail/fresh-green-cabbage/374791
 Target,cabbage,1133.98,g,1.99,2026-12-02,https://www.target.com/p/green-cabbage-each/-/A-14919613
 Walmart,cabbage,1247.38,g,2.42,2026-12-02,https://www.walmart.com/search?q=green+cabbage
-Costco,carrot,2267.96,g,4.99,2026-12-02,https://app.warehouserunner.com/costco/6984-carrots-5-lbs
-H-E-B,carrot,907.185,g,1.97,2026-12-02,https://www.heb.com/product-detail/h-e-b-fresh-whole-carrots/4833553
-Target,carrot,907.185,g,2.79,2026-12-02,https://www.target.com/p/carrots-2lb-good-38-gather-8482/-/A-85760481
-Walmart,carrot,907.185,g,1.97,2026-12-02,https://www.walmart.com/ip/Fresh-Carrots-2-lb-Bag/10535757
+Costco,carrot,30,count,5.94,2026-12-26,https://app.warehouserunner.com/costco/6984-carrots-5-lbs
+H-E-B,carrot,12,count,1.97,2026-12-26,https://www.heb.com/product-detail/h-e-b-fresh-whole-carrots-2-lb-bag/4833553
+Target,carrot,6,count,1.49,2026-12-26,https://www.target.com/p/organic-carrots-1lb-good-38-gather-8482/-/A-85760297
+Walmart,carrot,6,count,1.13,2026-12-26,https://www.walmart.com/ip/594131148
 Costco,cheddar cheese,907.185,g,5.49,2026-12-02,https://app.warehouserunner.com/costco/22093-kirkland-signature-sharp-cheddar-cheese-2-pound-block
 H-E-B,cheddar cheese,226.796,g,2.98,2026-12-02,https://www.heb.com/product-detail/h-e-b-sharp-cheddar-shredded-cheese/123820
 Target,cheddar cheese,226.796,g,1.99,2026-12-02,https://www.target.com/p/sharp-cheddar-cheese-8oz-good-gather-8482/-/A-54340519
@@ -134,10 +134,12 @@ Costco,heavy cream,946.353,ml,4.49,2026-11-30,https://app.warehouserunner.com/co
 H-E-B,heavy cream,473,ml,3.39,2026-11-30,https://www.heb.com/product-detail/h-e-b-heavy-whipping-cream/676456
 Target,heavy cream,473,ml,2.99,2026-11-30,https://www.target.com/p/heavy-whipping-cream-16-fl-oz-1pt-good-38-gather-8482/-/A-54550905
 Walmart,heavy cream,473.176,ml,2.96,2026-11-30,https://www.walmart.com/ip/Land-O-Lakes-Heavy-Whipping-Cream-16-fl-oz/15556068
-Costco,honey,2268,g,13.99,2026-11-30,https://www.costco.com/p/-/kirkland-signature-wild-flower-honey-5-lbs/100516925
-H-E-B,honey,453.6,g,11.46,2026-11-30,https://www.heb.com/product-detail/nate-s-honey-100-pure-organic-raw-unfiltered-honey/2017576
-Target,honey,340,g,6.99,2026-11-30,https://www.target.com/p/organic-wildflower-pure-honey-12oz-good-38-gather-8482/-/A-54436262
-Walmart,honey,907,g,10.97,2026-11-30,https://www.walmart.com/ip/Great-Value-Clover-Honey-32-oz/19856937
+Costco,honey,958,ml,12.49,2026-12-26,https://app.warehouserunner.com/costco/1294226-kirkland-signature-socal-raw-honey-48-oz-3lbs
+Costco,honey,1597,ml,13.07,2026-12-26,https://app.warehouserunner.com/costco/1347776-kirkland-signature-wildflower-honey-80-ounce-bottle
+H-E-B,honey,240,ml,3.54,2026-12-26,https://www.heb.com/product-detail/hill-country-fare-clover-honey-bear-12-oz/123681
+H-E-B,honey,479,ml,8.12,2026-12-26,https://www.heb.com/product-detail/h-e-b-texas-wildflower-honey-24-oz/1626661
+Target,honey,479,ml,7.59,2026-12-26,https://www.target.com/p/pure-clover-honey-24oz-good-38-gather-8482/-/A-54436207
+Walmart,honey,240,ml,3.74,2026-12-26,https://www.walmart.com/ip/20647992
 Costco,hummus,964,g,5.89,2026-11-30,https://app.warehouserunner.com/costco/2251987-kirkland-signature-organic-hummus-34-oz-2-12-lb
 H-E-B,hummus,226.8,g,3.62,2026-11-30,https://www.heb.com/heb/product-detail/h-e-b-organics-traditional-hummus/1948311
 Target,hummus,283,g,2.99,2026-11-30,https://www.target.com/p/classic-hummus-10oz-good-gather-8482/-/A-54531895
@@ -214,7 +216,7 @@ Walmart,tortilla wrap,8,count,2.12,2026-11-30,https://www.walmart.com/ip/Great-V
 Costco,vegetable broth,5678.12,ml,15.99,2026-11-30,https://app.warehouserunner.com/costco/1958562-kettle-and-fire-organic-veg-broth-6-32-ounce-cartons
 H-E-B,vegetable broth,946,ml,1.98,2026-11-30,https://www.heb.com/product-detail/h-e-b-vegetable-broth/2229651
 Target,vegetable broth,946,ml,1.69,2026-11-30,https://www.target.com/p/vegetable-broth-32oz-good-38-gather-8482/-/A-54581350
-Costco,yellow onion,4535.92,g,8.79,2026-11-30,https://app.warehouserunner.com/costco/699753-yellow-onions-10-lbs
-H-E-B,yellow onion,1360.78,g,2.52,2026-11-30,https://www.heb.com/product-detail/fresh-yellow-onions/449732
-Target,yellow onion,1360.78,g,3.59,2026-11-30,https://www.target.com/p/yellow-onions-3lb-bag-good-38-gather-8482/-/A-77788700
-Walmart,yellow onion,1360.78,g,3.12,2026-11-30,https://www.walmart.com/ip/Fresh-Yellow-Onions-3-lb-Bag/10447842
+Costco,yellow onion,12,count,7.93,2026-12-26,https://app.warehouserunner.com/costco/67245-yellow-onions-10-lbs
+H-E-B,yellow onion,1,count,0.49,2026-12-26,https://www.heb.com/product-detail/318939
+Target,yellow onion,1,count,0.99,2026-12-26,https://www.target.com/p/yellow-onion-each/-/A-13474244
+Walmart,yellow onion,1,count,0.70,2026-12-26,https://www.walmart.com/ip/51259212

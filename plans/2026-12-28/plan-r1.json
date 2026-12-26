@@ -1,0 +1,1823 @@
+{
+  "plan_id": "2026-12-28",
+  "revision": 1,
+  "feedback": [],
+  "warnings": [],
+  "plan": {
+    "summary": "A high-protein week mixing Kerala and other Indian dishes with Italian, Korean and Mexican meals, using your shrimp, rice and eggs. Ashwin's solo lunches are Indian or an easy soup, and Kelda's school boxes need no reheating. Batches carry over a day or two to keep weeknights short, and proteins are concentrated in chicken thighs and ground turkey to help the roughly $115 budget (prices not checked).",
+    "days": [
+      {
+        "day": "monday",
+        "meals": [
+          {
+            "slot": "breakfast",
+            "recipe_id": "egg-bhurji-toast",
+            "note": "cook the masala base, scramble 4 eggs fresh"
+          },
+          {
+            "slot": "pre-lunch snack",
+            "recipe_id": "berry-yogurt-cups",
+            "note": "make all the cups"
+          },
+          {
+            "slot": "lunch",
+            "recipe_id": "kerala-parippu",
+            "note": "cook fresh; save 1 serving for Ashwin on Tuesday"
+          },
+          {
+            "slot": "pre-dinner snack",
+            "recipe_id": "masala-chickpeas",
+            "note": "roast a batch"
+          },
+          {
+            "slot": "dinner",
+            "recipe_id": "shrimp-spinach-pasta",
+            "note": "quick dinner for an early night, uses pantry shrimp"
+          }
+        ]
+      },
+      {
+        "day": "tuesday",
+        "meals": [
+          {
+            "slot": "breakfast",
+            "recipe_id": "overnight-oats",
+            "note": "made Monday night"
+          },
+          {
+            "slot": "pre-lunch snack",
+            "recipe_id": "hummus-veg-sticks",
+            "note": "pack Kelda's portion"
+          },
+          {
+            "slot": "lunch",
+            "for": [
+              "Kelda"
+            ],
+            "recipe_id": "chicken-yogurt-wraps",
+            "note": "packed lunch box with ice pack"
+          },
+          {
+            "slot": "lunch",
+            "for": [
+              "Ashwin"
+            ],
+            "recipe_id": "kerala-parippu",
+            "note": "leftover dal and rice at home"
+          },
+          {
+            "slot": "pre-dinner snack",
+            "recipe_id": "chili-garlic-edamame",
+            "note": "make the batch"
+          },
+          {
+            "slot": "dinner",
+            "recipe_id": "gochujang-turkey-bowl",
+            "note": "cook 4 servings"
+          }
+        ]
+      },
+      {
+        "day": "wednesday",
+        "meals": [
+          {
+            "slot": "breakfast",
+            "recipe_id": "egg-bhurji-toast",
+            "note": "reuse Monday's masala base"
+          },
+          {
+            "slot": "pre-lunch snack",
+            "recipe_id": "berry-yogurt-cups",
+            "note": ""
+          },
+          {
+            "slot": "lunch",
+            "recipe_id": "gochujang-turkey-bowl",
+            "note": "leftovers from Tuesday"
+          },
+          {
+            "slot": "pre-dinner snack",
+            "recipe_id": "hummus-veg-sticks",
+            "note": ""
+          },
+          {
+            "slot": "dinner",
+            "recipe_id": "kerala-shrimp-curry",
+            "note": "save 1 serving for Ashwin on Thursday"
+          }
+        ]
+      },
+      {
+        "day": "thursday",
+        "meals": [
+          {
+            "slot": "breakfast",
+            "recipe_id": "overnight-oats",
+            "note": ""
+          },
+          {
+            "slot": "pre-lunch snack",
+            "recipe_id": "masala-chickpeas",
+            "note": "pack Kelda's portion"
+          },
+          {
+            "slot": "lunch",
+            "for": [
+              "Kelda"
+            ],
+            "recipe_id": "chicken-yogurt-wraps",
+            "note": "packed lunch box; roll the wrap fresh"
+          },
+          {
+            "slot": "lunch",
+            "for": [
+              "Ashwin"
+            ],
+            "recipe_id": "kerala-shrimp-curry",
+            "note": "leftovers at home"
+          },
+          {
+            "slot": "pre-dinner snack",
+            "recipe_id": "chili-garlic-edamame",
+            "note": ""
+          },
+          {
+            "slot": "dinner",
+            "recipe_id": "chicken-tortilla-soup",
+            "note": "save 1 serving for Friday"
+          }
+        ]
+      },
+      {
+        "day": "friday",
+        "meals": [
+          {
+            "slot": "breakfast",
+            "recipe_id": "overnight-oats",
+            "note": ""
+          },
+          {
+            "slot": "pre-lunch snack",
+            "recipe_id": "berry-yogurt-cups",
+            "note": "pack Kelda's portion with ice pack"
+          },
+          {
+            "slot": "lunch",
+            "for": [
+              "Kelda"
+            ],
+            "recipe_id": "black-bean-corn-salad",
+            "note": "packed lunch box"
+          },
+          {
+            "slot": "lunch",
+            "for": [
+              "Ashwin"
+            ],
+            "recipe_id": "chicken-tortilla-soup",
+            "note": "leftover soup at home"
+          },
+          {
+            "slot": "pre-dinner snack",
+            "recipe_id": "masala-chickpeas",
+            "note": "re-crisp in a hot pan if soft"
+          },
+          {
+            "slot": "dinner",
+            "recipe_id": "kerala-beef-fry",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "day": "saturday",
+        "meals": [
+          {
+            "slot": "breakfast",
+            "recipe_id": "huevos-rancheros",
+            "note": "make the full sauce, fry 4 eggs today"
+          },
+          {
+            "slot": "pre-lunch snack",
+            "recipe_id": "chili-garlic-edamame",
+            "note": ""
+          },
+          {
+            "slot": "lunch",
+            "recipe_id": "chicken-tikka-masala",
+            "note": "cook 4 servings"
+          },
+          {
+            "slot": "pre-dinner snack",
+            "recipe_id": "cheese-tomato-bites",
+            "note": ""
+          },
+          {
+            "slot": "dinner",
+            "recipe_id": "chicken-tacos",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "day": "sunday",
+        "meals": [
+          {
+            "slot": "breakfast",
+            "recipe_id": "huevos-rancheros",
+            "note": "reheat sauce, fry eggs fresh"
+          },
+          {
+            "slot": "pre-lunch snack",
+            "recipe_id": "hummus-veg-sticks",
+            "note": ""
+          },
+          {
+            "slot": "lunch",
+            "recipe_id": "chicken-tikka-masala",
+            "note": "leftovers from Saturday"
+          },
+          {
+            "slot": "pre-dinner snack",
+            "recipe_id": "cheese-tomato-bites",
+            "note": ""
+          },
+          {
+            "slot": "dinner",
+            "recipe_id": "turkey-meatball-pasta",
+            "note": "prep-day cooking"
+          }
+        ]
+      }
+    ],
+    "recipes": [
+      {
+        "id": "egg-bhurji-toast",
+        "name": "Egg Bhurji on Toast",
+        "servings": 4,
+        "prep_minutes": 10,
+        "cook_minutes": 10,
+        "ingredients": [
+          {
+            "item": "eggs",
+            "quantity": 8,
+            "unit": "count",
+            "display": "8 eggs"
+          },
+          {
+            "item": "yellow onion",
+            "quantity": 1,
+            "unit": "count",
+            "display": "1 onion"
+          },
+          {
+            "item": "cherry tomatoes",
+            "quantity": 100,
+            "unit": "g",
+            "display": "2/3 cup cherry tomatoes"
+          },
+          {
+            "item": "bread",
+            "quantity": 8,
+            "unit": "count",
+            "display": "8 slices bread"
+          },
+          {
+            "item": "butter",
+            "quantity": 20,
+            "unit": "g",
+            "display": "1.5 tbsp butter"
+          },
+          {
+            "item": "spices",
+            "quantity": 4,
+            "unit": "g",
+            "display": "turmeric and chili to taste"
+          }
+        ],
+        "steps": [
+          "Saute chopped onion, tomatoes and spices in butter; refrigerate half for Wednesday.",
+          "Add 4 eggs to the warm base and scramble until just set.",
+          "Serve on toast."
+        ],
+        "storage": "Masala base keeps 3 days in the fridge; scramble eggs fresh."
+      },
+      {
+        "id": "overnight-oats",
+        "name": "Berry Protein Overnight Oats",
+        "servings": 6,
+        "prep_minutes": 10,
+        "cook_minutes": 0,
+        "ingredients": [
+          {
+            "item": "rolled oats",
+            "quantity": 300,
+            "unit": "g",
+            "display": "3 1/3 cups oats"
+          },
+          {
+            "item": "milk",
+            "quantity": 600,
+            "unit": "ml",
+            "display": "2 1/2 cups milk"
+          },
+          {
+            "item": "greek yogurt",
+            "quantity": 500,
+            "unit": "g",
+            "display": "2 cups Greek yogurt"
+          },
+          {
+            "item": "chia seeds",
+            "quantity": 45,
+            "unit": "g",
+            "display": "1/4 cup chia"
+          },
+          {
+            "item": "frozen mixed berries",
+            "quantity": 240,
+            "unit": "g",
+            "display": "1 3/4 cups berries"
+          },
+          {
+            "item": "honey",
+            "quantity": 45,
+            "unit": "ml",
+            "display": "3 tbsp honey"
+          }
+        ],
+        "steps": [
+          "Mix oats, milk, yogurt, chia and honey.",
+          "Divide into 6 jars, top with berries and chill overnight."
+        ],
+        "storage": "Fridge up to 4 days."
+      },
+      {
+        "id": "berry-yogurt-cups",
+        "name": "Berry Greek Yogurt Cups",
+        "servings": 6,
+        "prep_minutes": 5,
+        "cook_minutes": 0,
+        "ingredients": [
+          {
+            "item": "greek yogurt",
+            "quantity": 720,
+            "unit": "g",
+            "display": "3 cups Greek yogurt"
+          },
+          {
+            "item": "frozen mixed berries",
+            "quantity": 240,
+            "unit": "g",
+            "display": "1 3/4 cups berries"
+          },
+          {
+            "item": "honey",
+            "quantity": 30,
+            "unit": "ml",
+            "display": "2 tbsp honey"
+          }
+        ],
+        "steps": [
+          "Divide yogurt into 6 lidded cups.",
+          "Top with berries and honey."
+        ],
+        "storage": "Fridge up to 5 days; pack with an ice pack."
+      },
+      {
+        "id": "hummus-veg-sticks",
+        "name": "Hummus with Veggie Sticks",
+        "servings": 6,
+        "prep_minutes": 10,
+        "cook_minutes": 0,
+        "ingredients": [
+          {
+            "item": "hummus",
+            "quantity": 300,
+            "unit": "g",
+            "display": "10 oz hummus"
+          },
+          {
+            "item": "carrot",
+            "quantity": 3,
+            "unit": "count",
+            "display": "3 carrots"
+          },
+          {
+            "item": "cucumber",
+            "quantity": 2,
+            "unit": "count",
+            "display": "2 cucumbers"
+          }
+        ],
+        "steps": [
+          "Cut carrots into sticks and portion with hummus.",
+          "Slice cucumber on the day for crunch."
+        ],
+        "storage": "Fridge up to 5 days, veg separate from hummus."
+      },
+      {
+        "id": "masala-chickpeas",
+        "name": "Masala Roasted Chickpeas",
+        "servings": 6,
+        "prep_minutes": 5,
+        "cook_minutes": 30,
+        "ingredients": [
+          {
+            "item": "chickpeas",
+            "quantity": 480,
+            "unit": "g",
+            "display": "2 cans chickpeas, drained"
+          },
+          {
+            "item": "vegetable oil",
+            "quantity": 20,
+            "unit": "ml",
+            "display": "4 tsp oil"
+          },
+          {
+            "item": "garam masala",
+            "quantity": 5,
+            "unit": "g",
+            "display": "2 tsp garam masala"
+          },
+          {
+            "item": "chili powder",
+            "quantity": 3,
+            "unit": "g",
+            "display": "1 tsp chili powder"
+          }
+        ],
+        "steps": [
+          "Pat chickpeas dry and toss with oil and salt.",
+          "Roast at 425F for 30 minutes, then toss with spices."
+        ],
+        "storage": "Fridge up to 4 days; re-crisp in a pan."
+      },
+      {
+        "id": "chili-garlic-edamame",
+        "name": "Chili Garlic Edamame",
+        "servings": 6,
+        "prep_minutes": 5,
+        "cook_minutes": 6,
+        "ingredients": [
+          {
+            "item": "edamame",
+            "quantity": 500,
+            "unit": "g",
+            "display": "about 1 lb frozen edamame in pods"
+          },
+          {
+            "item": "sesame oil",
+            "quantity": 10,
+            "unit": "ml",
+            "display": "2 tsp sesame oil"
+          },
+          {
+            "item": "garlic powder",
+            "quantity": 2,
+            "unit": "g",
+            "display": "1/2 tsp garlic powder"
+          },
+          {
+            "item": "chili powder",
+            "quantity": 2,
+            "unit": "g",
+            "display": "1/2 tsp chili powder"
+          }
+        ],
+        "steps": [
+          "Steam edamame.",
+          "Toss with sesame oil, garlic powder, chili and salt."
+        ],
+        "storage": "Fridge up to 4 days."
+      },
+      {
+        "id": "cheese-tomato-bites",
+        "name": "Cheddar and Tomato Bites",
+        "servings": 4,
+        "prep_minutes": 5,
+        "cook_minutes": 0,
+        "ingredients": [
+          {
+            "item": "cheddar cheese",
+            "quantity": 120,
+            "unit": "g",
+            "display": "4 oz cheddar"
+          },
+          {
+            "item": "cherry tomatoes",
+            "quantity": 200,
+            "unit": "g",
+            "display": "1 1/3 cups cherry tomatoes"
+          }
+        ],
+        "steps": [
+          "Cube cheese and serve with halved tomatoes and black pepper."
+        ],
+        "storage": "Fridge up to 3 days."
+      },
+      {
+        "id": "kerala-parippu",
+        "name": "Kerala Parippu Curry with Rice",
+        "servings": 3,
+        "prep_minutes": 10,
+        "cook_minutes": 25,
+        "ingredients": [
+          {
+            "item": "lentils",
+            "quantity": 200,
+            "unit": "g",
+            "display": "1 cup lentils"
+          },
+          {
+            "item": "coconut milk",
+            "quantity": 100,
+            "unit": "ml",
+            "display": "scant 1/2 cup coconut milk"
+          },
+          {
+            "item": "rice",
+            "quantity": 200,
+            "unit": "g",
+            "display": "1 cup rice"
+          },
+          {
+            "item": "curry leaves",
+            "quantity": 3,
+            "unit": "g",
+            "display": "10 curry leaves"
+          },
+          {
+            "item": "garlic",
+            "quantity": 10,
+            "unit": "g",
+            "display": "3 cloves garlic"
+          },
+          {
+            "item": "spices",
+            "quantity": 4,
+            "unit": "g",
+            "display": "turmeric and mustard seeds"
+          },
+          {
+            "item": "cumin",
+            "quantity": 3,
+            "unit": "g",
+            "display": "1 tsp cumin"
+          }
+        ],
+        "steps": [
+          "Simmer lentils with turmeric until soft while the rice cooks.",
+          "Stir in coconut milk and cumin.",
+          "Temper mustard seeds, garlic and curry leaves in oil and pour over."
+        ],
+        "storage": "Fridge up to 3 days."
+      },
+      {
+        "id": "shrimp-spinach-pasta",
+        "name": "Garlic Shrimp Spinach Pasta",
+        "servings": 2,
+        "prep_minutes": 10,
+        "cook_minutes": 15,
+        "ingredients": [
+          {
+            "item": "shrimps",
+            "quantity": 340,
+            "unit": "g",
+            "display": "12 oz shrimp"
+          },
+          {
+            "item": "pasta",
+            "quantity": 180,
+            "unit": "g",
+            "display": "6 oz pasta"
+          },
+          {
+            "item": "spinach",
+            "quantity": 100,
+            "unit": "g",
+            "display": "3 cups spinach"
+          },
+          {
+            "item": "crushed tomatoes",
+            "quantity": 200,
+            "unit": "g",
+            "display": "3/4 cup crushed tomatoes"
+          },
+          {
+            "item": "garlic",
+            "quantity": 12,
+            "unit": "g",
+            "display": "4 cloves garlic"
+          },
+          {
+            "item": "parmesan cheese",
+            "quantity": 25,
+            "unit": "g",
+            "display": "1/4 cup parmesan"
+          }
+        ],
+        "steps": [
+          "Boil pasta.",
+          "Saute garlic and shrimp in olive oil, add tomatoes and spinach.",
+          "Toss with pasta and parmesan."
+        ],
+        "storage": "Best eaten fresh."
+      },
+      {
+        "id": "chicken-yogurt-wraps",
+        "name": "Chicken Yogurt Salad Wraps",
+        "servings": 2,
+        "prep_minutes": 15,
+        "cook_minutes": 15,
+        "ingredients": [
+          {
+            "item": "chicken thighs",
+            "quantity": 300,
+            "unit": "g",
+            "display": "10 oz chicken thighs"
+          },
+          {
+            "item": "greek yogurt",
+            "quantity": 80,
+            "unit": "g",
+            "display": "1/3 cup Greek yogurt"
+          },
+          {
+            "item": "tortilla wrap",
+            "quantity": 2,
+            "unit": "count",
+            "display": "2 wraps"
+          },
+          {
+            "item": "cucumber",
+            "quantity": 1,
+            "unit": "count",
+            "display": "1 cucumber"
+          },
+          {
+            "item": "spinach",
+            "quantity": 40,
+            "unit": "g",
+            "display": "1 cup spinach"
+          },
+          {
+            "item": "lime",
+            "quantity": 1,
+            "unit": "count",
+            "display": "1 lime"
+          }
+        ],
+        "steps": [
+          "Season and pan-cook chicken on Monday, then cool and chop.",
+          "Mix with yogurt, lime, salt and pepper.",
+          "Roll into wraps with cucumber and spinach on the day."
+        ],
+        "storage": "Filling keeps 3 days in the fridge; assemble each morning."
+      },
+      {
+        "id": "gochujang-turkey-bowl",
+        "name": "Gochujang Turkey Rice Bowls",
+        "servings": 4,
+        "prep_minutes": 15,
+        "cook_minutes": 15,
+        "ingredients": [
+          {
+            "item": "ground turkey",
+            "quantity": 500,
+            "unit": "g",
+            "display": "1.1 lb ground turkey"
+          },
+          {
+            "item": "rice",
+            "quantity": 260,
+            "unit": "g",
+            "display": "1 1/3 cups rice"
+          },
+          {
+            "item": "gochujang",
+            "quantity": 50,
+            "unit": "g",
+            "display": "3 tbsp gochujang"
+          },
+          {
+            "item": "soy sauce",
+            "quantity": 30,
+            "unit": "ml",
+            "display": "2 tbsp soy sauce"
+          },
+          {
+            "item": "cabbage",
+            "quantity": 300,
+            "unit": "g",
+            "display": "4 cups shredded cabbage"
+          },
+          {
+            "item": "carrot",
+            "quantity": 2,
+            "unit": "count",
+            "display": "2 carrots"
+          },
+          {
+            "item": "ginger",
+            "quantity": 10,
+            "unit": "g",
+            "display": "1 tbsp ginger"
+          },
+          {
+            "item": "sesame seeds",
+            "quantity": 8,
+            "unit": "g",
+            "display": "1 tbsp sesame seeds"
+          }
+        ],
+        "steps": [
+          "Cook rice.",
+          "Brown turkey with ginger, then add gochujang and soy.",
+          "Stir-fry cabbage and carrot.",
+          "Assemble bowls and sprinkle sesame seeds."
+        ],
+        "storage": "Fridge up to 3 days."
+      },
+      {
+        "id": "kerala-shrimp-curry",
+        "name": "Kerala Coconut Shrimp Curry with Rice",
+        "servings": 3,
+        "prep_minutes": 15,
+        "cook_minutes": 20,
+        "ingredients": [
+          {
+            "item": "shrimps",
+            "quantity": 340,
+            "unit": "g",
+            "display": "12 oz shrimp"
+          },
+          {
+            "item": "coconut milk",
+            "quantity": 300,
+            "unit": "ml",
+            "display": "1 1/4 cups coconut milk"
+          },
+          {
+            "item": "rice",
+            "quantity": 200,
+            "unit": "g",
+            "display": "1 cup rice"
+          },
+          {
+            "item": "yellow onion",
+            "quantity": 1,
+            "unit": "count",
+            "display": "1 onion"
+          },
+          {
+            "item": "ginger",
+            "quantity": 10,
+            "unit": "g",
+            "display": "1 tbsp ginger"
+          },
+          {
+            "item": "garlic",
+            "quantity": 10,
+            "unit": "g",
+            "display": "3 cloves garlic"
+          },
+          {
+            "item": "curry leaves",
+            "quantity": 3,
+            "unit": "g",
+            "display": "10 curry leaves"
+          },
+          {
+            "item": "tomato puree",
+            "quantity": 100,
+            "unit": "g",
+            "display": "1/3 cup tomato puree"
+          },
+          {
+            "item": "spices",
+            "quantity": 8,
+            "unit": "g",
+            "display": "turmeric, coriander, chili"
+          }
+        ],
+        "steps": [
+          "Cook rice.",
+          "Saute onion, ginger, garlic and curry leaves.",
+          "Add spices and tomato puree, then coconut milk.",
+          "Simmer the shrimp until just cooked."
+        ],
+        "storage": "Fridge up to 2 days."
+      },
+      {
+        "id": "chicken-tortilla-soup",
+        "name": "Chicken Black Bean Tortilla Soup",
+        "servings": 3,
+        "prep_minutes": 10,
+        "cook_minutes": 25,
+        "ingredients": [
+          {
+            "item": "chicken thighs",
+            "quantity": 400,
+            "unit": "g",
+            "display": "14 oz chicken thighs"
+          },
+          {
+            "item": "black beans",
+            "quantity": 240,
+            "unit": "g",
+            "display": "1 can black beans, drained"
+          },
+          {
+            "item": "corn",
+            "quantity": 150,
+            "unit": "g",
+            "display": "1 cup corn"
+          },
+          {
+            "item": "crushed tomatoes",
+            "quantity": 250,
+            "unit": "g",
+            "display": "1 cup crushed tomatoes"
+          },
+          {
+            "item": "vegetable broth",
+            "quantity": 750,
+            "unit": "ml",
+            "display": "3 cups broth"
+          },
+          {
+            "item": "corn tortillas",
+            "quantity": 3,
+            "unit": "count",
+            "display": "3 tortillas"
+          },
+          {
+            "item": "cumin",
+            "quantity": 4,
+            "unit": "g",
+            "display": "2 tsp cumin"
+          },
+          {
+            "item": "avocado",
+            "quantity": 1,
+            "unit": "count",
+            "display": "1 avocado"
+          }
+        ],
+        "steps": [
+          "Simmer chicken with broth, tomatoes and cumin for 20 minutes.",
+          "Shred chicken, add beans and corn.",
+          "Top with crisped tortilla strips and avocado, cutting it fresh each day."
+        ],
+        "storage": "Fridge up to 3 days."
+      },
+      {
+        "id": "black-bean-corn-salad",
+        "name": "Black Bean Corn Cheddar Salad",
+        "servings": 1,
+        "prep_minutes": 10,
+        "cook_minutes": 0,
+        "ingredients": [
+          {
+            "item": "black beans",
+            "quantity": 150,
+            "unit": "g",
+            "display": "2/3 cup black beans"
+          },
+          {
+            "item": "corn",
+            "quantity": 80,
+            "unit": "g",
+            "display": "1/2 cup corn"
+          },
+          {
+            "item": "cherry tomatoes",
+            "quantity": 80,
+            "unit": "g",
+            "display": "1/2 cup cherry tomatoes"
+          },
+          {
+            "item": "cheddar cheese",
+            "quantity": 30,
+            "unit": "g",
+            "display": "1 oz cheddar"
+          },
+          {
+            "item": "lime",
+            "quantity": 1,
+            "unit": "count",
+            "display": "1 lime"
+          }
+        ],
+        "steps": [
+          "Thaw corn.",
+          "Toss everything with lime, olive oil, cumin and salt."
+        ],
+        "storage": "Fridge up to 2 days."
+      },
+      {
+        "id": "kerala-beef-fry",
+        "name": "Kerala Pepper Beef Fry with Rice",
+        "servings": 2,
+        "prep_minutes": 15,
+        "cook_minutes": 15,
+        "ingredients": [
+          {
+            "item": "beef sirloin",
+            "quantity": 340,
+            "unit": "g",
+            "display": "12 oz sirloin"
+          },
+          {
+            "item": "rice",
+            "quantity": 140,
+            "unit": "g",
+            "display": "3/4 cup rice"
+          },
+          {
+            "item": "yellow onion",
+            "quantity": 1,
+            "unit": "count",
+            "display": "1 onion"
+          },
+          {
+            "item": "ginger",
+            "quantity": 10,
+            "unit": "g",
+            "display": "1 tbsp ginger"
+          },
+          {
+            "item": "garlic",
+            "quantity": 10,
+            "unit": "g",
+            "display": "3 cloves garlic"
+          },
+          {
+            "item": "curry leaves",
+            "quantity": 3,
+            "unit": "g",
+            "display": "10 curry leaves"
+          },
+          {
+            "item": "garam masala",
+            "quantity": 4,
+            "unit": "g",
+            "display": "2 tsp garam masala"
+          },
+          {
+            "item": "cabbage",
+            "quantity": 200,
+            "unit": "g",
+            "display": "2 1/2 cups cabbage"
+          }
+        ],
+        "steps": [
+          "Cook rice.",
+          "Slice beef thin and coat with garam masala and black pepper.",
+          "Sear beef on high heat and set aside.",
+          "Fry onion, ginger, garlic and curry leaves, then return beef.",
+          "Quickly stir-fry cabbage as a side."
+        ],
+        "storage": "Best eaten fresh."
+      },
+      {
+        "id": "huevos-rancheros",
+        "name": "Huevos Rancheros",
+        "servings": 4,
+        "prep_minutes": 10,
+        "cook_minutes": 15,
+        "ingredients": [
+          {
+            "item": "eggs",
+            "quantity": 8,
+            "unit": "count",
+            "display": "8 eggs"
+          },
+          {
+            "item": "corn tortillas",
+            "quantity": 8,
+            "unit": "count",
+            "display": "8 tortillas"
+          },
+          {
+            "item": "black beans",
+            "quantity": 240,
+            "unit": "g",
+            "display": "1 can black beans"
+          },
+          {
+            "item": "crushed tomatoes",
+            "quantity": 200,
+            "unit": "g",
+            "display": "3/4 cup crushed tomatoes"
+          },
+          {
+            "item": "cheddar cheese",
+            "quantity": 60,
+            "unit": "g",
+            "display": "1/2 cup cheddar"
+          },
+          {
+            "item": "cilantro",
+            "quantity": 10,
+            "unit": "g",
+            "display": "a small handful"
+          }
+        ],
+        "steps": [
+          "Simmer tomatoes with cumin and chili; warm the beans.",
+          "Toast tortillas and fry eggs.",
+          "Layer and top with cheese and cilantro."
+        ],
+        "storage": "Sauce and beans keep 3 days; cook eggs fresh."
+      },
+      {
+        "id": "chicken-tikka-masala",
+        "name": "Chicken Tikka Masala with Rice",
+        "servings": 4,
+        "prep_minutes": 25,
+        "cook_minutes": 35,
+        "ingredients": [
+          {
+            "item": "chicken thighs",
+            "quantity": 600,
+            "unit": "g",
+            "display": "1.3 lb chicken thighs"
+          },
+          {
+            "item": "greek yogurt",
+            "quantity": 150,
+            "unit": "g",
+            "display": "2/3 cup Greek yogurt"
+          },
+          {
+            "item": "crushed tomatoes",
+            "quantity": 400,
+            "unit": "g",
+            "display": "1 2/3 cups crushed tomatoes"
+          },
+          {
+            "item": "heavy cream",
+            "quantity": 80,
+            "unit": "ml",
+            "display": "1/3 cup cream"
+          },
+          {
+            "item": "yellow onion",
+            "quantity": 1,
+            "unit": "count",
+            "display": "1 onion"
+          },
+          {
+            "item": "garlic",
+            "quantity": 15,
+            "unit": "g",
+            "display": "5 cloves garlic"
+          },
+          {
+            "item": "ginger",
+            "quantity": 15,
+            "unit": "g",
+            "display": "1.5 tbsp ginger"
+          },
+          {
+            "item": "garam masala",
+            "quantity": 10,
+            "unit": "g",
+            "display": "4 tsp garam masala"
+          },
+          {
+            "item": "rice",
+            "quantity": 200,
+            "unit": "g",
+            "display": "1 cup rice"
+          }
+        ],
+        "steps": [
+          "Marinate chicken in yogurt and half the garam masala for 30 minutes.",
+          "Sear or broil the chicken.",
+          "Cook onion, garlic and ginger, add tomatoes and remaining spice.",
+          "Simmer with chicken, finish with cream and serve with rice."
+        ],
+        "storage": "Fridge up to 3 days."
+      },
+      {
+        "id": "chicken-tacos",
+        "name": "Chicken Tacos with Lime Slaw",
+        "servings": 2,
+        "prep_minutes": 15,
+        "cook_minutes": 15,
+        "ingredients": [
+          {
+            "item": "chicken thighs",
+            "quantity": 300,
+            "unit": "g",
+            "display": "10 oz chicken thighs"
+          },
+          {
+            "item": "corn tortillas",
+            "quantity": 6,
+            "unit": "count",
+            "display": "6 tortillas"
+          },
+          {
+            "item": "cabbage",
+            "quantity": 150,
+            "unit": "g",
+            "display": "2 cups cabbage"
+          },
+          {
+            "item": "avocado",
+            "quantity": 1,
+            "unit": "count",
+            "display": "1 avocado"
+          },
+          {
+            "item": "sour cream",
+            "quantity": 60,
+            "unit": "g",
+            "display": "1/4 cup sour cream"
+          },
+          {
+            "item": "lime",
+            "quantity": 1,
+            "unit": "count",
+            "display": "1 lime"
+          },
+          {
+            "item": "cilantro",
+            "quantity": 15,
+            "unit": "g",
+            "display": "a handful"
+          }
+        ],
+        "steps": [
+          "Season chicken with chili and cumin, sear and chop.",
+          "Toss cabbage with lime and salt.",
+          "Fill warm tortillas with chicken, slaw, avocado, sour cream and cilantro."
+        ],
+        "storage": "Best eaten fresh."
+      },
+      {
+        "id": "turkey-meatball-pasta",
+        "name": "Turkey Meatball Marinara Pasta",
+        "servings": 2,
+        "prep_minutes": 20,
+        "cook_minutes": 25,
+        "ingredients": [
+          {
+            "item": "ground turkey",
+            "quantity": 300,
+            "unit": "g",
+            "display": "10 oz ground turkey"
+          },
+          {
+            "item": "breadcrumbs",
+            "quantity": 30,
+            "unit": "g",
+            "display": "1/4 cup breadcrumbs"
+          },
+          {
+            "item": "eggs",
+            "quantity": 1,
+            "unit": "count",
+            "display": "1 egg"
+          },
+          {
+            "item": "parmesan cheese",
+            "quantity": 25,
+            "unit": "g",
+            "display": "1/4 cup parmesan"
+          },
+          {
+            "item": "crushed tomatoes",
+            "quantity": 400,
+            "unit": "g",
+            "display": "1 2/3 cups crushed tomatoes"
+          },
+          {
+            "item": "pasta",
+            "quantity": 180,
+            "unit": "g",
+            "display": "6 oz pasta"
+          },
+          {
+            "item": "fresh basil",
+            "quantity": 10,
+            "unit": "g",
+            "display": "a few leaves"
+          }
+        ],
+        "steps": [
+          "Mix turkey, breadcrumbs, egg, parmesan and garlic powder; roll into balls.",
+          "Brown, then simmer in tomatoes for 15 minutes.",
+          "Serve over pasta with basil."
+        ],
+        "storage": "Fridge up to 3 days."
+      }
+    ],
+    "prep_plan": [
+      "Monday: make yogurt cups (Mon, Wed, Fri) and roast chickpeas (Mon, Thu, Fri) while the dal cooks",
+      "Monday evening: assemble overnight oats (Tue, Thu, Fri) and cook the wrap chicken",
+      "Tuesday: cook turkey bowls for Tuesday dinner and Wednesday lunch; make edamame (Tue, Thu, Sat)",
+      "Wednesday and Thursday: set aside one serving of shrimp curry and one of soup for Ashwin's lunches",
+      "Keep frozen shrimp frozen until the night before each use",
+      "Sunday (prep day): make the meatballs and marinara for dinner"
+    ]
+  },
+  "grocery": {
+    "total": 156.97,
+    "weekly_budget": 115.38,
+    "lines": [
+      {
+        "item": "eggs",
+        "unit": "count",
+        "need": 11.0,
+        "store": "Walmart",
+        "packages": 1,
+        "package_qty": 12.0,
+        "unit_price": 1.67,
+        "cost": 1.67,
+        "updated": "2026-12-02",
+        "source_url": "https://www.walmart.com/ip/Great-Value-Large-White-Eggs-12-Count/145051970"
+      },
+      {
+        "item": "yellow onion",
+        "unit": "count",
+        "need": 4.0,
+        "store": "H-E-B",
+        "packages": 4,
+        "package_qty": 1.0,
+        "unit_price": 0.49,
+        "cost": 1.96,
+        "updated": "2026-12-26",
+        "source_url": "https://www.heb.com/product-detail/318939"
+      },
+      {
+        "item": "cherry tomatoes",
+        "unit": "g",
+        "need": 380.0,
+        "store": "Target",
+        "packages": 2,
+        "package_qty": 283.495,
+        "unit_price": 2.59,
+        "cost": 5.18,
+        "updated": "2026-12-02",
+        "source_url": "https://www.target.com/p/premium-cherry-tomatoes-10oz-good-38-gather-8482-packaging-may-vary/-/A-82667108"
+      },
+      {
+        "item": "bread",
+        "unit": "count",
+        "need": 8.0,
+        "store": "Walmart",
+        "packages": 8,
+        "package_qty": 1.0,
+        "unit_price": 1.52,
+        "cost": 12.16,
+        "updated": "2026-12-02",
+        "source_url": "https://www.walmart.com/ip/Great-Value-White-Round-Top-Bread-Loaf-20-oz/10315355"
+      },
+      {
+        "item": "butter",
+        "unit": "g",
+        "need": 20.0,
+        "store": "Target",
+        "packages": 1,
+        "package_qty": 453.592,
+        "unit_price": 3.19,
+        "cost": 3.19,
+        "updated": "2026-12-02",
+        "source_url": "https://www.instacart.com/store/target/products/22619149-good-gather-unsalted-butter-sticks-1-lb"
+      },
+      {
+        "item": "rolled oats",
+        "unit": "g",
+        "need": 300.0,
+        "store": "Walmart",
+        "packages": 1,
+        "package_qty": 1190.68,
+        "unit_price": 4.18,
+        "cost": 4.18,
+        "updated": "2026-11-30",
+        "source_url": "https://www.walmart.com/ip/3-pack-Great-Value-Instant-Whole-Grain-Quick-Rolled-Oats-Cup/15352150319"
+      },
+      {
+        "item": "milk",
+        "unit": "ml",
+        "need": 600.0,
+        "store": "Target",
+        "packages": 1,
+        "package_qty": 3785.41,
+        "unit_price": 2.99,
+        "cost": 2.99,
+        "updated": "2026-11-30",
+        "source_url": "https://www.target.com/p/vitamin-d-whole-milk-1gal-good-38-gather-8482/-/A-13276134"
+      },
+      {
+        "item": "greek yogurt",
+        "unit": "g",
+        "need": 1450.0,
+        "store": "Walmart",
+        "packages": 2,
+        "package_qty": 907.185,
+        "unit_price": 2.94,
+        "cost": 5.88,
+        "updated": "2026-11-30",
+        "source_url": "https://www.walmart.com/ip/Great-Value-Plain-Nonfat-Greek-Yogurt-32-oz-Tub/26559565"
+      },
+      {
+        "item": "chia seeds",
+        "unit": "g",
+        "need": 45.0,
+        "store": "H-E-B",
+        "packages": 1,
+        "package_qty": 453.592,
+        "unit_price": 4.98,
+        "cost": 4.98,
+        "updated": "2026-12-02",
+        "source_url": "https://www.heb.com/product-detail/h-e-b-herbals-whole-chia-seeds/1956788"
+      },
+      {
+        "item": "frozen mixed berries",
+        "unit": "g",
+        "need": 480.0,
+        "store": "Target",
+        "packages": 2,
+        "package_qty": 340.194,
+        "unit_price": 2.99,
+        "cost": 5.98,
+        "updated": "2026-12-02",
+        "source_url": "https://www.target.com/p/frozen-mixed-berries-12oz-good-38-gather-8482/-/A-54532197"
+      },
+      {
+        "item": "honey",
+        "unit": "ml",
+        "need": 75.0,
+        "store": "H-E-B",
+        "packages": 1,
+        "package_qty": 240.0,
+        "unit_price": 3.54,
+        "cost": 3.54,
+        "updated": "2026-12-26",
+        "source_url": "https://www.heb.com/product-detail/hill-country-fare-clover-honey-bear-12-oz/123681"
+      },
+      {
+        "item": "hummus",
+        "unit": "g",
+        "need": 300.0,
+        "store": "Walmart",
+        "packages": 2,
+        "package_qty": 283.0,
+        "unit_price": 2.87,
+        "cost": 5.74,
+        "updated": "2026-11-30",
+        "source_url": "https://www.walmart.com/ip/Marketside-Gluten-Free-Classic-Hummus-10-oz-Ready-to-Eat-Resealable-Cup-2-Tbsp-28g-Servings/128642379"
+      },
+      {
+        "item": "carrot",
+        "unit": "count",
+        "need": 5.0,
+        "store": "Walmart",
+        "packages": 1,
+        "package_qty": 6.0,
+        "unit_price": 1.13,
+        "cost": 1.13,
+        "updated": "2026-12-26",
+        "source_url": "https://www.walmart.com/ip/594131148"
+      },
+      {
+        "item": "cucumber",
+        "unit": "count",
+        "need": 3.0,
+        "store": "Walmart",
+        "packages": 3,
+        "package_qty": 1.0,
+        "unit_price": 0.72,
+        "cost": 2.16,
+        "updated": "2026-12-13",
+        "source_url": "https://www.walmart.com/ip/Fresh-Cucumber-Each/44390954"
+      },
+      {
+        "item": "chickpeas",
+        "unit": "g",
+        "need": 480.0,
+        "store": "Walmart",
+        "packages": 2,
+        "package_qty": 439.418,
+        "unit_price": 0.92,
+        "cost": 1.84,
+        "updated": "2026-12-02",
+        "source_url": "https://www.walmart.com/c/kp/garbozo-bean"
+      },
+      {
+        "item": "garam masala",
+        "unit": "g",
+        "need": 19.0,
+        "store": "H-E-B",
+        "packages": 1,
+        "package_qty": 51.029,
+        "unit_price": 5.28,
+        "cost": 5.28,
+        "updated": "2026-12-02",
+        "source_url": "https://www.heb.com/product-detail/adams-reserve-garam-masala/3211065"
+      },
+      {
+        "item": "edamame",
+        "unit": "g",
+        "need": 500.0,
+        "store": "Walmart",
+        "packages": 2,
+        "package_qty": 340.194,
+        "unit_price": 1.92,
+        "cost": 3.84,
+        "updated": "2026-12-02",
+        "source_url": "https://www.walmart.com/ip/Great-Value-Frozen-Edamame-12-oz/328567678"
+      },
+      {
+        "item": "sesame oil",
+        "unit": "ml",
+        "need": 10.0,
+        "store": "H-E-B",
+        "packages": 1,
+        "package_qty": 147.868,
+        "unit_price": 3.48,
+        "cost": 3.48,
+        "updated": "2026-11-30",
+        "source_url": "https://www.heb.com/product-detail/kikkoman-100-pure-sesame-oil/2166842"
+      },
+      {
+        "item": "cheddar cheese",
+        "unit": "g",
+        "need": 210.0,
+        "store": "Walmart",
+        "packages": 1,
+        "package_qty": 226.796,
+        "unit_price": 1.97,
+        "cost": 1.97,
+        "updated": "2026-12-02",
+        "source_url": "https://www.walmart.com/ip/Great-Value-Block-Medium-Cheddar-Cheese-8-oz-Plastic-Packaging/34186942"
+      },
+      {
+        "item": "lentils",
+        "unit": "g",
+        "need": 200.0,
+        "store": "Walmart",
+        "packages": 1,
+        "package_qty": 454.0,
+        "unit_price": 1.92,
+        "cost": 1.92,
+        "updated": "2026-11-30",
+        "source_url": "https://www.instacart.com/products/26157708?retailerSlug=walmart&from_gpp=true"
+      },
+      {
+        "item": "coconut milk",
+        "unit": "ml",
+        "need": 400.0,
+        "store": "Walmart",
+        "packages": 2,
+        "package_qty": 399.243,
+        "unit_price": 2.23,
+        "cost": 4.46,
+        "updated": "2026-12-02",
+        "source_url": "https://www.walmart.com/ip/Great-Value-Coconut-Milk-13-5-fl-oz-Can/1522874513"
+      },
+      {
+        "item": "curry leaves",
+        "unit": "g",
+        "need": 9.0,
+        "store": "H-E-B",
+        "packages": 1,
+        "package_qty": 42.524,
+        "unit_price": 1.98,
+        "cost": 1.98,
+        "updated": "2026-12-02",
+        "source_url": "https://www.heb.com/product-detail/fresh-curry-leaves/16019082"
+      },
+      {
+        "item": "garlic",
+        "unit": "g",
+        "need": 57.0,
+        "store": "Walmart",
+        "packages": 1,
+        "package_qty": 85.049,
+        "unit_price": 1.48,
+        "cost": 1.48,
+        "updated": "2026-12-02",
+        "source_url": "https://www.walmart.com/ip/Spice-World-Fresh-Garlic-Sleeve-3-Count/55014398"
+      },
+      {
+        "item": "pasta",
+        "unit": "g",
+        "need": 360.0,
+        "store": "H-E-B",
+        "packages": 1,
+        "package_qty": 453.592,
+        "unit_price": 0.98,
+        "cost": 0.98,
+        "updated": "2026-11-30",
+        "source_url": "https://www.heb.com/product-detail/hill-country-fare-spaghetti-pasta/4130005"
+      },
+      {
+        "item": "spinach",
+        "unit": "g",
+        "need": 140.0,
+        "store": "Walmart",
+        "packages": 1,
+        "package_qty": 283.495,
+        "unit_price": 1.97,
+        "cost": 1.97,
+        "updated": "2026-11-30",
+        "source_url": "https://www.walmart.com/ip/Marketside-Fresh-Spinach-10-oz-Bag-Fresh/13893738"
+      },
+      {
+        "item": "crushed tomatoes",
+        "unit": "g",
+        "need": 1450.0,
+        "store": "Walmart",
+        "packages": 2,
+        "package_qty": 793.787,
+        "unit_price": 1.52,
+        "cost": 3.04,
+        "updated": "2026-12-02",
+        "source_url": "https://www.walmart.com/ip/Great-Value-Crushed-Tomatoes-28-Oz/10415230"
+      },
+      {
+        "item": "parmesan cheese",
+        "unit": "g",
+        "need": 50.0,
+        "store": "Target",
+        "packages": 1,
+        "package_qty": 170.097,
+        "unit_price": 1.99,
+        "cost": 1.99,
+        "updated": "2026-11-30",
+        "source_url": "https://postmates.com/store/target-stlouis-park/"
+      },
+      {
+        "item": "chicken thighs",
+        "unit": "g",
+        "need": 1600.0,
+        "store": "Walmart",
+        "packages": 1,
+        "package_qty": 1814.37,
+        "unit_price": 7.96,
+        "cost": 7.96,
+        "updated": "2026-12-02",
+        "source_url": "https://business.walmart.com/ip/Great-Value-All-Natural-Chicken-Thighs-4-lb-Frozen/10414667"
+      },
+      {
+        "item": "tortilla wrap",
+        "unit": "count",
+        "need": 2.0,
+        "store": "Walmart",
+        "packages": 1,
+        "package_qty": 8.0,
+        "unit_price": 2.12,
+        "cost": 2.12,
+        "updated": "2026-11-30",
+        "source_url": "https://www.walmart.com/ip/Great-Value-Burrito-Flour-Tortillas-20-oz-8-Count/339860540"
+      },
+      {
+        "item": "lime",
+        "unit": "count",
+        "need": 3.0,
+        "store": "Walmart",
+        "packages": 3,
+        "package_qty": 1.0,
+        "unit_price": 0.62,
+        "cost": 1.86,
+        "updated": "2026-11-30",
+        "source_url": "https://business.walmart.com/ip/Limes-2-lb-Bag/44391064"
+      },
+      {
+        "item": "ground turkey",
+        "unit": "g",
+        "need": 800.0,
+        "store": "Costco",
+        "packages": 2,
+        "package_qty": 453.592,
+        "unit_price": 2.99,
+        "cost": 5.98,
+        "updated": "2026-11-30",
+        "source_url": "https://app.warehouserunner.com/costco/22992-fresh-ground-turkey-93-lean-7-fat-per-lb"
+      },
+      {
+        "item": "gochujang",
+        "unit": "g",
+        "need": 50.0,
+        "store": "Target",
+        "packages": 1,
+        "package_qty": 344.73,
+        "unit_price": 4.99,
+        "cost": 4.99,
+        "updated": "2026-12-02",
+        "source_url": "https://www.target.com/p/bibigo-gochujang-hot-sweet-sauce-12-16oz/-/A-91806443"
+      },
+      {
+        "item": "soy sauce",
+        "unit": "ml",
+        "need": 30.0,
+        "store": "Walmart",
+        "packages": 1,
+        "package_qty": 443.603,
+        "unit_price": 1.82,
+        "cost": 1.82,
+        "updated": "2026-11-30",
+        "source_url": "https://www.walmart.com/ip/Great-Value-Naturally-Brewed-Soy-Sauce-15-fl-oz/10315653"
+      },
+      {
+        "item": "cabbage",
+        "unit": "g",
+        "need": 650.0,
+        "store": "Target",
+        "packages": 1,
+        "package_qty": 1133.98,
+        "unit_price": 1.99,
+        "cost": 1.99,
+        "updated": "2026-12-02",
+        "source_url": "https://www.target.com/p/green-cabbage-each/-/A-14919613"
+      },
+      {
+        "item": "ginger",
+        "unit": "g",
+        "need": 45.0,
+        "store": "Target",
+        "packages": 1,
+        "package_qty": 453.592,
+        "unit_price": 2.99,
+        "cost": 2.99,
+        "updated": "2026-12-02",
+        "source_url": "https://www.target.com/p/ginger-root-1lb-bag/-/A-47900025"
+      },
+      {
+        "item": "sesame seeds",
+        "unit": "g",
+        "need": 8.0,
+        "store": "Target",
+        "packages": 1,
+        "package_qty": 63.786,
+        "unit_price": 2.29,
+        "cost": 2.29,
+        "updated": "2026-11-30",
+        "source_url": "https://www.target.com/p/sesame-seeds-2-25oz-good-38-gather-8482/-/A-85386962"
+      },
+      {
+        "item": "tomato puree",
+        "unit": "g",
+        "need": 100.0,
+        "store": "Walmart",
+        "packages": 1,
+        "package_qty": 822.136,
+        "unit_price": 1.88,
+        "cost": 1.88,
+        "updated": "2026-11-30",
+        "source_url": "https://www.walmart.com/ip/Great-Value-Tomato-Puree-29-oz/10415512"
+      },
+      {
+        "item": "black beans",
+        "unit": "g",
+        "need": 630.0,
+        "store": "Walmart",
+        "packages": 2,
+        "package_qty": 425.243,
+        "unit_price": 0.92,
+        "cost": 1.84,
+        "updated": "2026-12-02",
+        "source_url": "https://www.walmart.com/ip/Great-Value-Black-Beans-15-oz-Can/10534038"
+      },
+      {
+        "item": "corn",
+        "unit": "g",
+        "need": 230.0,
+        "store": "Walmart",
+        "packages": 1,
+        "package_qty": 432.33,
+        "unit_price": 0.5,
+        "cost": 0.5,
+        "updated": "2026-12-02",
+        "source_url": "https://www.walmart.com/ip/Great-Value-Golden-Sweet-Whole-Kernel-Corn-Canned-Corn-15-oz-Can/10315427"
+      },
+      {
+        "item": "vegetable broth",
+        "unit": "ml",
+        "need": 750.0,
+        "store": "Target",
+        "packages": 1,
+        "package_qty": 946.0,
+        "unit_price": 1.69,
+        "cost": 1.69,
+        "updated": "2026-11-30",
+        "source_url": "https://www.target.com/p/vegetable-broth-32oz-good-38-gather-8482/-/A-54581350"
+      },
+      {
+        "item": "corn tortillas",
+        "unit": "count",
+        "need": 17.0,
+        "store": "H-E-B",
+        "packages": 1,
+        "package_qty": 30.0,
+        "unit_price": 1.98,
+        "cost": 1.98,
+        "updated": "2026-12-02",
+        "source_url": "https://www.heb.com/product-detail/h-e-b-yellow-corn-tortillas/324990"
+      },
+      {
+        "item": "avocado",
+        "unit": "count",
+        "need": 2.0,
+        "store": "H-E-B",
+        "packages": 2,
+        "package_qty": 1.0,
+        "unit_price": 0.97,
+        "cost": 1.94,
+        "updated": "2026-12-02",
+        "source_url": "https://www.heb.com/product-detail/fresh-large-hass-avocado/318627"
+      },
+      {
+        "item": "beef sirloin",
+        "unit": "g",
+        "need": 340.0,
+        "store": "H-E-B",
+        "packages": 1,
+        "package_qty": 508.023,
+        "unit_price": 11.75,
+        "cost": 11.75,
+        "updated": "2026-12-02",
+        "source_url": "https://www.heb.com/product-detail/h-e-b-beef-top-sirloin-steak-usda-select/371824"
+      },
+      {
+        "item": "cilantro",
+        "unit": "g",
+        "need": 25.0,
+        "store": "H-E-B",
+        "packages": 1,
+        "package_qty": 56.699,
+        "unit_price": 0.57,
+        "cost": 0.57,
+        "updated": "2026-12-02",
+        "source_url": "https://www.heb.com/product-detail/fresh-cilantro/325175"
+      },
+      {
+        "item": "heavy cream",
+        "unit": "ml",
+        "need": 80.0,
+        "store": "Walmart",
+        "packages": 1,
+        "package_qty": 473.176,
+        "unit_price": 2.96,
+        "cost": 2.96,
+        "updated": "2026-11-30",
+        "source_url": "https://www.walmart.com/ip/Land-O-Lakes-Heavy-Whipping-Cream-16-fl-oz/15556068"
+      },
+      {
+        "item": "sour cream",
+        "unit": "g",
+        "need": 60.0,
+        "store": "Walmart",
+        "packages": 1,
+        "package_qty": 453.592,
+        "unit_price": 1.84,
+        "cost": 1.84,
+        "updated": "2026-11-30",
+        "source_url": "https://www.walmart.com/ip/Great-Value-Original-Sour-Cream-16-oz-Tub/12335111"
+      },
+      {
+        "item": "breadcrumbs",
+        "unit": "g",
+        "need": 30.0,
+        "store": "H-E-B",
+        "packages": 1,
+        "package_qty": 425.25,
+        "unit_price": 1.27,
+        "cost": 1.27,
+        "updated": "2026-12-02",
+        "source_url": "https://www.heb.com/product-detail/hill-country-fare-plain-bread-crumbs/1868712"
+      },
+      {
+        "item": "fresh basil",
+        "unit": "g",
+        "need": 10.0,
+        "store": "Walmart",
+        "packages": 1,
+        "package_qty": 14.175,
+        "unit_price": 1.78,
+        "cost": 1.78,
+        "updated": "2026-12-02",
+        "source_url": "https://www.walmart.com/ip/Fresh-Basil-0-5-oz-Clamshell/3757188318"
+      }
+    ],
+    "skipped_staples": [
+      "chili powder",
+      "cumin",
+      "garlic powder",
+      "spices",
+      "vegetable oil"
+    ],
+    "from_pantry": [
+      "rice",
+      "shrimps"
+    ]
+  }
+}
